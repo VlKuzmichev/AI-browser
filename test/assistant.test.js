@@ -5,7 +5,7 @@ import {Readable} from 'node:stream';
 process.env.AI_API_KEY='test-key';
 process.env.AI_MODEL_NAME='test-model';
 process.env.AI_MODEL_URL='https://model.example/v1';
-const {handleRequest}=await import('../server.js');
+const {default:handleRequest}=await import('../api/assistant.js');
 
 function request(url,method='GET',body=''){
   const req=Readable.from(body?[body]:[]);
