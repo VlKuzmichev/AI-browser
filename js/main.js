@@ -10,6 +10,7 @@ const sections = [
   ["ratings.html", "Рейтинги"],
   ["calculator.html", "Калькулятор"],
   ["news.html", "Новости"],
+  ["assistant.html", "AI-помощник"],
 ];
 const nav = document.createElement("nav");
 nav.className = "site-navigation";
