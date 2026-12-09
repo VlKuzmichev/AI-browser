@@ -1,0 +1,621 @@
+[
+  {
+    "name": "Claude Code",
+    "vendor": "Anthropic",
+    "icon": "✳",
+    "tone": "amber",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Терминал",
+      "Файлы"
+    ],
+    "use": "Автономная работа с кодом в терминале: анализ, правки и запуск проекта.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Агент для разработки в существующих репозиториях. Читает кодовую базу, выполняет команды и вносит изменения с контролем через терминал.",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+    "id": "agents-1",
+    "sourceUrl": "https://docs.anthropic.com/en/docs/claude-code/overview",
+    "verifiedAt": null,
+    "category": [
+      "coding"
+    ],
+    "deployment": [
+      "local",
+      "cloud"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Терминал",
+      "VS Code",
+      "JetBrains",
+      "Браузер"
+    ],
+    "autonomy": null,
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "anthropic",
+    "documentationUrl": "https://code.claude.com/docs/en/overview",
+    "capabilitiesSourceUrl": "https://code.claude.com/docs/en/overview",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedTariff": {
+      "price": "По тарифу Claude",
+      "priceSub": "Pro $20/мес · Max от $100/мес"
+    }
+  },
+  {
+    "name": "OpenAI Codex",
+    "vendor": "OpenAI",
+    "icon": "◉",
+    "tone": "dark",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Облачные задачи",
+      "Git"
+    ],
+    "use": "Делегирование задач по программированию в облачных средах и локально.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Программный агент OpenAI для выполнения задач по разработке в изолированных окружениях, работы с репозиториями и проверки изменений.",
+    "url": "https://openai.com/codex/",
+    "id": "agents-2",
+    "sourceUrl": "https://openai.com/codex/",
+    "verifiedAt": null,
+    "category": [
+      "coding"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Терминал"
+    ],
+    "autonomy": null,
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "openai",
+    "documentationUrl": "https://github.com/openai/codex",
+    "capabilitiesSourceUrl": "https://github.com/openai/codex",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedTariff": {
+      "price": "Включён в план",
+      "priceSub": "ChatGPT Plus $20/мес · Pro от $200/мес"
+    }
+  },
+  {
+    "name": "Cursor Agent",
+    "vendor": "Anysphere",
+    "icon": "◈",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Терминал",
+      "Тестирование"
+    ],
+    "use": "Разработка и проверка изменений кода",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Агент для разработки ПО. По официальному сайту, облачные агенты используют отдельные компьютеры для сборки и тестирования; доступны терминал и подключения к Slack и GitHub.",
+    "url": "https://cursor.com/",
+    "id": "agents-3",
+    "sourceUrl": "https://cursor.com/",
+    "verifiedAt": null,
+    "category": [
+      "coding"
+    ],
+    "deployment": [
+      "local",
+      "cloud"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Терминал",
+      "Slack",
+      "GitHub"
+    ],
+    "autonomy": "Поставщик заявляет автономное и параллельное выполнение задач; результаты требуют проверки.",
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "anysphere",
+    "unverifiedTariff": {
+      "price": "Включён в план",
+      "priceSub": "Pro $20/мес · модели могут тарифицироваться отдельно"
+    },
+    "capabilitiesSourceUrl": "https://cursor.com/",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "GitHub Copilot",
+    "vendor": "GitHub / Microsoft",
+    "icon": "⌘",
+    "tone": "dark",
+    "price": "От $10 / пользователь / месяц",
+    "priceSub": "Платные подписки · есть ограниченный Free",
+    "cost": null,
+    "skills": [
+      "Код",
+      "IDE",
+      "GitHub"
+    ],
+    "use": "Разработка и проверка изменений в репозиториях",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Агент GitHub для разработки: работа с репозиториями, задачами и pull request, проверка изменений. Доступен через IDE, терминал, приложение и облачные сессии; набор возможностей зависит от плана.",
+    "url": "https://github.com/features/copilot/plans",
+    "id": "agents-4",
+    "sourceUrl": "https://github.com/features/copilot/plans",
+    "verifiedAt": null,
+    "category": [
+      "coding"
+    ],
+    "deployment": [
+      "local",
+      "cloud"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "GitHub",
+      "VS Code",
+      "Visual Studio",
+      "JetBrains",
+      "Терминал",
+      "Slack",
+      "Teams"
+    ],
+    "autonomy": null,
+    "freePlan": true,
+    "plans": [
+      {
+        "name": "Free",
+        "type": "free",
+        "price": 0,
+        "limits": "2000 дополнений в месяц, ограниченное использование чата и агента.",
+        "currency": "USD",
+        "period": "month",
+        "sourceUrl": "https://github.com/features/copilot/plans",
+        "verifiedAt": "2026-12-06"
+      },
+      {
+        "name": "Pro",
+        "type": "subscription",
+        "price": 10,
+        "limits": "На пользователя в месяц. Включено 15 USD AI credits, переменная часть может изменяться.",
+        "currency": "USD",
+        "period": "month",
+        "sourceUrl": "https://github.com/features/copilot/plans",
+        "verifiedAt": "2026-12-06"
+      },
+      {
+        "name": "Pro+",
+        "type": "subscription",
+        "price": 39,
+        "limits": "На пользователя в месяц. Включено 70 USD AI credits, переменная часть может изменяться.",
+        "currency": "USD",
+        "period": "month",
+        "sourceUrl": "https://github.com/features/copilot/plans",
+        "verifiedAt": "2026-12-06"
+      },
+      {
+        "name": "Max",
+        "type": "subscription",
+        "price": 100,
+        "limits": "На пользователя в месяц. Включено 200 USD AI credits, переменная часть может изменяться.",
+        "currency": "USD",
+        "period": "month",
+        "sourceUrl": "https://github.com/features/copilot/plans",
+        "verifiedAt": "2026-12-06"
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "plansSourceUrl": "https://github.com/features/copilot/plans",
+    "plansVerifiedAt": "2026-12-06",
+    "providerId": "github-microsoft",
+    "capabilitiesSourceUrl": "https://github.com/features/copilot",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Gemini CLI",
+    "vendor": "Google",
+    "icon": "✦",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Автоматизация"
+    ],
+    "use": "Работа с кодом и автоматизация в терминале",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Терминальный агент для корпоративных сценариев Gemini Code Assist. Бесплатный индивидуальный доступ и планы Google AI Pro/Ultra перенесены в Antigravity CLI. README предупреждает, что инструмент не оптимизирован для Gemini 4+.",
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "id": "agents-5",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli",
+    "verifiedAt": null,
+    "category": [
+      "coding",
+      "automation"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Терминал",
+      "MCP"
+    ],
+    "autonomy": null,
+    "freePlan": false,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "google",
+    "unverifiedTariff": {
+      "price": "Бесплатный уровень",
+      "priceSub": "Лимиты зависят от аккаунта и модели"
+    },
+    "weak": "Корпоративная направленность; не предназначен для оценки производительности Gemini 4+.",
+    "capabilitiesSourceUrl": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/README.md",
+    "documentationUrl": "https://geminicli.com/docs/",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Devin",
+    "vendor": "Cognition",
+    "icon": "D",
+    "tone": "violet",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Браузер",
+      "Терминал"
+    ],
+    "use": "Асинхронное выполнение задач разработки в отдельном рабочем окружении.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Автономный инженерный агент, который может планировать задачу, работать с кодом, терминалом и браузером в облачной среде.",
+    "url": "https://devin.ai/pricing",
+    "id": "agents-6",
+    "sourceUrl": "https://devin.ai/pricing",
+    "verifiedAt": null,
+    "category": [
+      "coding"
+    ],
+    "deployment": [
+      "local",
+      "cloud"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Slack",
+      "Microsoft Teams",
+      "GitHub",
+      "GitLab",
+      "Linear",
+      "Jira"
+    ],
+    "autonomy": null,
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "cognition",
+    "documentationUrl": "https://docs.devin.ai/get-started/devin-intro",
+    "capabilitiesSourceUrl": "https://docs.devin.ai/get-started/devin-intro",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedTariff": {
+      "price": "От $20 за сессию",
+      "priceSub": "Тарифы и вычисления зависят от плана"
+    }
+  },
+  {
+    "name": "Windsurf Cascade",
+    "vendor": "Windsurf",
+    "icon": "≈",
+    "tone": "teal",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Код"
+    ],
+    "use": "Историческая запись агента для разработки",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Cascade помечен в документации Devin Desktop как устаревший агент. Новые диалоги запускаются с Devin Local; создание и открытие диалогов Cascade больше не поддерживается.",
+    "url": "https://windsurf.com/pricing",
+    "id": "agents-7",
+    "sourceUrl": "https://windsurf.com/pricing",
+    "verifiedAt": null,
+    "category": [
+      "coding"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "modelIds": [],
+    "integrations": [],
+    "autonomy": null,
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "windsurf",
+    "unverifiedTariff": {
+      "price": "Включён в план",
+      "priceSub": "Pro $15/мес · использование моделей зависит от плана"
+    },
+    "status": "legacy",
+    "weak": "Устаревший агент: новые и прежние диалоги Cascade больше не открываются.",
+    "capabilitiesSourceUrl": "https://docs.devin.ai/desktop/cascade",
+    "documentationUrl": "https://docs.devin.ai/desktop/cascade",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "OpenHands",
+    "vendor": "All Hands AI",
+    "icon": "◇",
+    "tone": "rose",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Автоматизация"
+    ],
+    "use": "Разработка и автоматизация инженерных задач",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Платформа запуска агентов для разработки. Agent Canvas можно разместить на собственном компьютере или сервере; OpenHands Cloud использует размещённые песочницы. Поддерживаются расширения и автоматизация по событиям.",
+    "url": "https://github.com/All-Hands-AI/OpenHands",
+    "id": "agents-8",
+    "sourceUrl": "https://github.com/All-Hands-AI/OpenHands",
+    "verifiedAt": null,
+    "category": [
+      "coding",
+      "automation"
+    ],
+    "deployment": [
+      "local",
+      "cloud"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "MCP",
+      "Git",
+      "Slack"
+    ],
+    "autonomy": null,
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "all-hands-ai",
+    "unverifiedTariff": {
+      "price": "Бесплатно · свой API",
+      "priceSub": "Инфраструктура и LLM оплачиваются отдельно"
+    },
+    "capabilitiesSourceUrl": "https://docs.openhands.dev/overview/introduction",
+    "documentationUrl": "https://docs.openhands.dev/overview/introduction",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "n8n AI Agent",
+    "vendor": "n8n GmbH",
+    "icon": "⌘",
+    "tone": "amber",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Автоматизация"
+    ],
+    "use": "Автоматизация рабочих процессов с вызовом инструментов",
+    "country": "Германия",
+    "flag": "🇩🇪",
+    "detail": "Узел AI Agent в n8n связывает чат-модель с инструментами и выбирает их вызовы для выполнения задачи. Требуется подключить как минимум один инструмент. Текущие узлы работают как Tools Agent.",
+    "url": "https://n8n.io/pricing/",
+    "id": "agents-9",
+    "sourceUrl": "https://n8n.io/pricing/",
+    "verifiedAt": null,
+    "category": [
+      "automation"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Инструменты и API через узлы n8n"
+    ],
+    "autonomy": null,
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "n8n-gmbh",
+    "unverifiedTariff": {
+      "price": "Бесплатно при self-host",
+      "priceSub": "Облако от €20/мес · LLM оплачивается отдельно"
+    },
+    "weak": "Требует настройки модели и подключённых инструментов; устаревший узел v1 подлежит замене.",
+    "capabilitiesSourceUrl": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent",
+    "documentationUrl": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "deploymentSourceUrl": "https://docs.n8n.io/deploy/host-n8n.md",
+    "deploymentVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Dify",
+    "vendor": "LangGenius",
+    "icon": "✧",
+    "tone": "teal",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Автоматизация"
+    ],
+    "use": "Агентные процессы и работа с базами знаний",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Платформа для агентных рабочих процессов и RAG. Официальный репозиторий указывает облачное размещение, VPC и самостоятельное развёртывание.",
+    "url": "https://dify.ai/pricing",
+    "id": "agents-10",
+    "sourceUrl": "https://dify.ai/pricing",
+    "verifiedAt": null,
+    "category": [
+      "automation"
+    ],
+    "deployment": [
+      "local",
+      "cloud"
+    ],
+    "modelIds": [],
+    "integrations": [],
+    "autonomy": null,
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "providerId": "langgenius",
+    "unverifiedTariff": {
+      "price": "Бесплатно · свой API",
+      "priceSub": "Облако от $59/мес · LLM отдельно"
+    },
+    "capabilitiesSourceUrl": "https://github.com/langgenius/dify",
+    "documentationUrl": "https://docs.dify.ai",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "OpenClaw",
+    "vendor": "OpenClaw Foundation",
+    "icon": "⌘",
+    "tone": "rose",
+    "price": "ПО без платного тарифа",
+    "priceSub": "Модели и инфраструктура оплачиваются отдельно",
+    "cost": null,
+    "skills": [
+      "Ассистент",
+      "Автоматизация",
+      "Мессенджеры"
+    ],
+    "use": "Персональные задачи через мессенджеры и подключаемые инструменты",
+    "country": null,
+    "flag": "",
+    "detail": "Персональный ассистент для собственного оборудования с подключением мессенджеров. Модели и агентные среды подключаются как плагины. Проект поддерживается OpenClaw Foundation.",
+    "url": "https://github.com/openclaw/openclaw",
+    "id": "agents-11",
+    "sourceUrl": "https://github.com/openclaw/openclaw",
+    "verifiedAt": null,
+    "category": [
+      "automation"
+    ],
+    "deployment": [
+      "local"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Discord",
+      "iMessage",
+      "Slack",
+      "Teams",
+      "Telegram",
+      "WhatsApp"
+    ],
+    "autonomy": null,
+    "freePlan": true,
+    "plans": [
+      {
+        "name": "Самостоятельный запуск",
+        "type": "free",
+        "price": 0,
+        "currency": "USD",
+        "period": null,
+        "limits": "Стоимость ПО. Расходы поставщика модели и собственного оборудования не включены; размещённого сервиса у проекта нет.",
+        "sourceUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md",
+        "verifiedAt": "2026-12-07"
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "providerId": "openclaw-foundation",
+    "unverifiedTariff": {
+      "price": "Бесплатно · свой API",
+      "priceSub": "Модель и хостинг оплачиваются отдельно"
+    },
+    "plansSourceUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md",
+    "plansVerifiedAt": "2026-12-07",
+    "capabilitiesSourceUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "documentationUrl": "https://docs.openclaw.ai",
+    "weak": "Запросы передаются настроенному поставщику модели и платформам чатов. Собственный запуск требует настройки и оборудования."
+  },
+  {
+    "id": "manus",
+    "name": "Manus",
+    "vendor": "Manus AI",
+    "providerId": "manus-ai",
+    "icon": "M",
+    "tone": "dark",
+    "price": "Тариф требует проверки",
+    "priceSub": "Планы и лимиты требуют проверки по источнику",
+    "cost": null,
+    "skills": [
+      "Автоматизация",
+      "Исследования",
+      "Файлы"
+    ],
+    "use": "Выполнение задач в виртуальной среде с планированием и подготовкой результатов.",
+    "country": "Неизвестно",
+    "flag": "",
+    "detail": "По документации Manus, агент работает в изолированной среде с файловой системой и интернет-доступом. Доступны подключения к внешним приложениям.",
+    "sourceUrl": "https://manus.im/docs/introduction/welcome",
+    "url": "https://manus.im/",
+    "verifiedAt": "2026-12-06",
+    "category": [
+      "automation",
+      "research"
+    ],
+    "deployment": [
+      "cloud"
+    ],
+    "modelIds": [],
+    "integrations": [
+      "Gmail",
+      "Notion",
+      "Slack",
+      "GitHub"
+    ],
+    "autonomy": "Автономное выполнение задач в виртуальной среде, по описанию поставщика",
+    "freePlan": null,
+    "plans": [],
+    "pros": [],
+    "cons": [],
+    "documentationUrl": "https://manus.im/docs/introduction/welcome",
+    "unverifiedTariff": {
+      "price": "Тариф требует проверки",
+      "priceSub": "Цена недоступна в прочитанной версии страницы тарифов"
+    }
+  }
+]

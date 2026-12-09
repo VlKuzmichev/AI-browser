@@ -1,0 +1,598 @@
+[
+  {
+    "id": "qwen3-8b",
+    "name": "Qwen3-8B",
+    "family": "Qwen3",
+    "providerId": "qwen",
+    "totalParameters": 8.2,
+    "activeParameters": null,
+    "contextTokens": 32768,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": {
+      "layers": 36,
+      "heads": 8,
+      "headDimension": 128,
+      "bytesPerElement": 2
+    },
+    "variants": [
+      {
+        "quantization": "BF16",
+        "bits": 16,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/Qwen/Qwen3-8B/tree/main"
+      },
+      {
+        "quantization": "Q4_K_M",
+        "bits": 4,
+        "format": "GGUF",
+        "fileSizeGB": 5.03,
+        "downloadUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/main/Qwen3-8B-Q4_K_M.gguf",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/main",
+        "verifiedAt": "2026-12-06",
+        "devices": [
+          "cpu",
+          "nvidia",
+          "apple"
+        ],
+        "cpuSupported": true,
+        "runtimeIds": [
+          "llama-cpp"
+        ],
+        "compatibilitySourceUrls": [
+          "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/docs/build.md",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/cli/README.md"
+        ],
+        "compatibilityVerifiedAt": "2026-12-06",
+        "offloadRuntimeIds": [
+          "llama-cpp"
+        ]
+      },
+      {
+        "quantization": "Q5_0",
+        "bits": 5,
+        "format": "GGUF",
+        "fileSizeGB": 5.72,
+        "downloadUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/main/Qwen3-8B-Q5_0.gguf",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/main",
+        "verifiedAt": "2026-12-06",
+        "devices": [
+          "cpu",
+          "nvidia",
+          "apple"
+        ],
+        "cpuSupported": true,
+        "runtimeIds": [
+          "llama-cpp"
+        ],
+        "compatibilitySourceUrls": [
+          "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/docs/build.md",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/cli/README.md"
+        ],
+        "compatibilityVerifiedAt": "2026-12-06",
+        "offloadRuntimeIds": [
+          "llama-cpp"
+        ]
+      },
+      {
+        "quantization": "Q5_K_M",
+        "bits": 5,
+        "format": "GGUF",
+        "fileSizeGB": 5.85,
+        "downloadUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/main/Qwen3-8B-Q5_K_M.gguf",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/main",
+        "verifiedAt": "2026-12-06",
+        "devices": [
+          "cpu",
+          "nvidia",
+          "apple"
+        ],
+        "cpuSupported": true,
+        "runtimeIds": [
+          "llama-cpp"
+        ],
+        "compatibilitySourceUrls": [
+          "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/docs/build.md",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/cli/README.md"
+        ],
+        "compatibilityVerifiedAt": "2026-12-06",
+        "offloadRuntimeIds": [
+          "llama-cpp"
+        ]
+      },
+      {
+        "quantization": "Q6_K",
+        "bits": 6,
+        "format": "GGUF",
+        "fileSizeGB": 6.73,
+        "downloadUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/main/Qwen3-8B-Q6_K.gguf",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/main",
+        "verifiedAt": "2026-12-06",
+        "devices": [
+          "cpu",
+          "nvidia",
+          "apple"
+        ],
+        "cpuSupported": true,
+        "runtimeIds": [
+          "llama-cpp"
+        ],
+        "compatibilitySourceUrls": [
+          "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/docs/build.md",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/cli/README.md"
+        ],
+        "compatibilityVerifiedAt": "2026-12-06",
+        "offloadRuntimeIds": [
+          "llama-cpp"
+        ]
+      },
+      {
+        "quantization": "Q8_0",
+        "bits": 8,
+        "format": "GGUF",
+        "fileSizeGB": 8.71,
+        "downloadUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/main/Qwen3-8B-Q8_0.gguf",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/main",
+        "verifiedAt": "2026-12-06",
+        "devices": [
+          "cpu",
+          "nvidia",
+          "apple"
+        ],
+        "cpuSupported": true,
+        "runtimeIds": [
+          "llama-cpp"
+        ],
+        "compatibilitySourceUrls": [
+          "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/docs/build.md",
+          "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/cli/README.md"
+        ],
+        "compatibilityVerifiedAt": "2026-12-06",
+        "offloadRuntimeIds": [
+          "llama-cpp"
+        ]
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json",
+    "verifiedAt": "2026-12-06",
+    "license": "Apache-2.0",
+    "runtimeIds": [
+      "llama-cpp",
+      "ollama",
+      "vllm"
+    ],
+    "useCases": [
+      "code",
+      "reasoning",
+      "text"
+    ],
+    "licenseSourceUrl": "https://huggingface.co/Qwen/Qwen3-8B",
+    "runtimeSourceUrl": "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
+    "architecture": "Causal Language Model",
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "commercialUseConditions": null,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "contextNotes": "Нативный контекст 32 768 токенов. Карточка описывает расширение до 131 072 через YaRN, требующее отдельной настройки; подбор использует нативный предел.",
+    "capabilitiesSourceUrl": "https://huggingface.co/Qwen/Qwen3-8B/raw/main/README.md",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "phi-4-mini-instruct",
+    "name": "Phi-4-mini-instruct",
+    "family": "Phi",
+    "providerId": "microsoft",
+    "totalParameters": 3.8,
+    "activeParameters": null,
+    "contextTokens": 131072,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": {
+      "layers": 32,
+      "heads": 8,
+      "headDimension": 128,
+      "bytesPerElement": 2
+    },
+    "variants": [
+      {
+        "quantization": "BF16",
+        "bits": 16,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/microsoft/Phi-4-mini-instruct/tree/main"
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/microsoft/Phi-4-mini-instruct/raw/main/config.json",
+    "verifiedAt": "2026-12-06",
+    "license": "MIT",
+    "licenseSourceUrl": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+    "runtimeIds": [
+      "vllm"
+    ],
+    "useCases": [
+      "reasoning",
+      "text"
+    ],
+    "architecture": null,
+    "russianLanguageQuality": "Русский указан среди поддерживаемых языков. Отдельная оценка качества русского здесь не подтверждена.",
+    "russianLanguageSourceUrl": "https://huggingface.co/microsoft/Phi-4-mini-instruct/raw/main/README.md",
+    "russianLanguageVerifiedAt": "2026-12-07",
+    "downloadCost": null,
+    "commercialUseConditions": null,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "capabilitiesSourceUrl": "https://huggingface.co/microsoft/Phi-4-mini-instruct/raw/main/README.md",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "deepseek-r1-distill-qwen-7b",
+    "name": "DeepSeek-R1-Distill-Qwen-7B",
+    "family": "DeepSeek R1 Distill",
+    "providerId": "deepseek",
+    "totalParameters": null,
+    "activeParameters": null,
+    "contextTokens": 131072,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": {
+      "layers": 28,
+      "heads": 4,
+      "headDimension": 128,
+      "bytesPerElement": 2
+    },
+    "variants": [
+      {
+        "quantization": "BF16",
+        "bits": 16,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/tree/main"
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/raw/main/config.json",
+    "verifiedAt": "2026-12-06",
+    "license": "MIT",
+    "licenseSourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "runtimeIds": [
+      "vllm"
+    ],
+    "useCases": [
+      "reasoning"
+    ],
+    "architecture": "Dense, дистилляция на базе Qwen",
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "commercialUseConditions": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "capabilitiesSourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/raw/main/README.md",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "mistral-7b-v03",
+    "name": "Mistral-7B-Instruct-v0.3",
+    "family": "Mistral",
+    "providerId": "mistral-ai",
+    "architecture": "MistralForCausalLM",
+    "totalParameters": null,
+    "activeParameters": null,
+    "contextTokens": 32768,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": {
+      "layers": 32,
+      "heads": 8,
+      "headDimension": 128,
+      "bytesPerElement": 2
+    },
+    "variants": [
+      {
+        "quantization": "BF16",
+        "bits": 16,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/tree/main"
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+    "verifiedAt": "2026-12-06",
+    "license": "Apache-2.0",
+    "licenseSourceUrl": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+    "runtimeIds": [
+      "vllm"
+    ],
+    "useCases": [
+      "text"
+    ],
+    "commercialUseConditions": null,
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "runtimeSourceUrl": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/raw/main/README.md",
+    "features": [
+      "function-calling"
+    ],
+    "capabilitiesSourceUrl": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/raw/main/README.md",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "configurationSourceUrl": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/resolve/main/config.json",
+    "configurationVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "mixtral-8x7b",
+    "name": "Mixtral-8x7B-Instruct-v0.1",
+    "family": "Mixtral",
+    "providerId": "mistral-ai",
+    "architecture": "MoE",
+    "totalParameters": 46.7,
+    "activeParameters": 12.9,
+    "contextTokens": null,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": null,
+    "variants": [
+      {
+        "quantization": "Исходные веса",
+        "bits": null,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1/tree/main"
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "verifiedAt": "2026-12-06",
+    "license": "Apache-2.0",
+    "licenseSourceUrl": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "runtimeIds": [
+      "vllm"
+    ],
+    "useCases": [
+      "code",
+      "text"
+    ],
+    "commercialUseConditions": null,
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "runtimeSourceUrl": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1/raw/main/README.md",
+    "contextNotes": "Публикация производителя указывает 32k. Точное значение конфигурации не проверено; числовой предел для подбора неизвестен.",
+    "capabilitiesSourceUrl": "https://mistral.ai/news/mixtral-of-experts/",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "llama-31-8b",
+    "name": "Llama-3.1-8B-Instruct",
+    "family": "Llama",
+    "providerId": "meta",
+    "architecture": "Авторегрессионный Transformer с GQA",
+    "totalParameters": 8,
+    "activeParameters": null,
+    "contextTokens": null,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": null,
+    "variants": [
+      {
+        "quantization": "Исходные веса",
+        "bits": null,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct/tree/main"
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "verifiedAt": "2026-12-06",
+    "license": "Llama 3.1 Community License",
+    "licenseSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE",
+    "runtimeIds": [],
+    "useCases": [
+      "text"
+    ],
+    "commercialUseConditions": "Собственная лицензия Meta, условия использования необходимо прочитать в репозитории.",
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "contextNotes": "Карточка Meta указывает 128k. Точное значение конфигурации выбранных весов не проверено.",
+    "capabilitiesSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "gpt-oss-20b",
+    "name": "gpt-oss-20b",
+    "family": "GPT-OSS",
+    "providerId": "openai",
+    "architecture": "MoE",
+    "totalParameters": 21,
+    "activeParameters": 3.6,
+    "contextTokens": 131072,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": null,
+    "variants": [
+      {
+        "quantization": "MXFP4",
+        "bits": null,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/openai/gpt-oss-20b/tree/main"
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/openai/gpt-oss-20b",
+    "verifiedAt": "2026-12-06",
+    "license": "Apache-2.0",
+    "licenseSourceUrl": "https://huggingface.co/openai/gpt-oss-20b",
+    "runtimeIds": [
+      "vllm",
+      "ollama",
+      "lm-studio"
+    ],
+    "useCases": [
+      "reasoning",
+      "text"
+    ],
+    "commercialUseConditions": null,
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "features": [
+      "function-calling",
+      "structured-output"
+    ],
+    "runtimeSourceUrl": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md",
+    "usageNotes": "Для корректной работы требуется формат harmony. Заявленные поставщиком 16 ГБ не заменяют оценку для конкретного устройства и контекста. MXFP4 относится к весам MoE, общая битность файла не предполагается.",
+    "capabilitiesSourceUrl": "https://huggingface.co/openai/gpt-oss-20b/raw/main/README.md",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "gemma-3-1b-it",
+    "name": "Gemma-3-1B-IT",
+    "family": "Gemma",
+    "providerId": "google",
+    "architecture": null,
+    "totalParameters": null,
+    "activeParameters": null,
+    "contextTokens": null,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": null,
+    "variants": [
+      {
+        "quantization": "Исходные веса",
+        "bits": null,
+        "format": "Safetensors",
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/google/gemma-3-1b-it/tree/main"
+      }
+    ],
+    "sourceUrl": "https://huggingface.co/google/gemma-3-1b-it",
+    "verifiedAt": "2026-12-06",
+    "license": "Gemma",
+    "licenseSourceUrl": "https://huggingface.co/google/gemma-3-1b-it",
+    "runtimeIds": [
+      "vllm"
+    ],
+    "useCases": [
+      "text",
+      "documents",
+      "reasoning"
+    ],
+    "commercialUseConditions": "Условия лицензии Gemma приведены в официальном репозитории.",
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "platforms": [],
+    "benchmarkIds": [],
+    "contextNotes": "Карточка семейства указывает 32K для размера 1B. Точная конфигурация выбранных весов недоступна для проверки.",
+    "capabilitiesSourceUrl": "https://gemma.ai/models/gemma-3/",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "id": "mistral-small-4-2603",
+    "name": "Mistral Small 4",
+    "family": "Mistral",
+    "providerId": "mistral-ai",
+    "architecture": "MoE",
+    "totalParameters": 119,
+    "activeParameters": 6.5,
+    "contextTokens": 256000,
+    "devices": [],
+    "cpuSupported": null,
+    "kvCache": null,
+    "variants": [
+      {
+        "quantization": "Исходные веса",
+        "bits": null,
+        "format": null,
+        "fileSizeGB": null,
+        "downloadUrl": "https://huggingface.co/mistralai/Mistral-Small-4-2603"
+      }
+    ],
+    "sourceUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+    "verifiedAt": "2026-12-06",
+    "license": "Apache-2.0",
+    "runtimeIds": [],
+    "useCases": [],
+    "russianLanguageQuality": null,
+    "russianLanguageSourceUrl": null,
+    "russianLanguageVerifiedAt": null,
+    "downloadCost": null,
+    "commercialUseConditions": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "platforms": [],
+    "benchmarkIds": []
+  }
+]

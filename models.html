@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>Облачные LLM — AI Compass</title>
+  <link rel="stylesheet" href="css/tailwind.css"><link rel="stylesheet" href="styles.css">
+</head>
+<body class="catalog-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="AI Compass, на главную"><span class="brand-mark">A</span><span>AI Compass</span></a>
+    <div class="topbar-actions"><a href="calculator.html">Калькулятор API</a>
+      <span class="local-badge"><span class="status-dot"></span> Локальный справочник</span>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Включить тёмную тему" title="Переключить тему"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Тёмная тема</span></button>
+    </div>
+  </header>
+
+  <main class="page-shell min-w-0">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> КАТАЛОГ ОБЛАЧНЫХ МОДЕЛЕЙ</div>
+        <h1>Облачные LLM</h1>
+        <p class="intro">Сравните возможности, контекст и проверенные тарифы API. Неизвестные цены и характеристики помечены в карточках.</p>
+        <div class="hero-meta"><span><strong id="total-count">—</strong> инструментов</span><i></i><span>Сравнение моделей</span><i></i><span>Цены в USD за 1 млн токенов</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-label visual-label-top"><span></span> INTELLIGENCE MAP / 2026</div>
+        <svg viewBox="0 0 620 380" role="presentation">
+          <defs>
+            <radialGradient id="coreGlow"><stop offset="0" stop-color="#98f4ff" stop-opacity=".95"/><stop offset=".24" stop-color="#38c7dc" stop-opacity=".56"/><stop offset="1" stop-color="#38c7dc" stop-opacity="0"/></radialGradient>
+            <linearGradient id="coreFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ddffff"/><stop offset=".42" stop-color="#75e3ed"/><stop offset="1" stop-color="#3874ed"/></linearGradient>
+            <linearGradient id="orbitStroke"><stop stop-color="#4c8aff" stop-opacity=".08"/><stop offset=".52" stop-color="#63e5ed" stop-opacity=".76"/><stop offset="1" stop-color="#8c77ff" stop-opacity=".12"/></linearGradient>
+            <filter id="blurGlow"><feGaussianBlur stdDeviation="18"/></filter>
+          </defs>
+          <circle cx="332" cy="190" r="126" fill="url(#coreGlow)" filter="url(#blurGlow)"/>
+          <g class="orbit orbit-one" fill="none" stroke="url(#orbitStroke)" stroke-width="1.2"><ellipse cx="332" cy="190" rx="218" ry="77" transform="rotate(-24 332 190)"/><ellipse cx="332" cy="190" rx="195" ry="91" transform="rotate(32 332 190)"/><ellipse cx="332" cy="190" rx="142" ry="128" transform="rotate(68 332 190)"/></g>
+          <g fill="none" stroke="#6588b1" stroke-opacity=".25" stroke-width=".7"><path d="M77 190h508M332 34v310M143 74l380 232M139 304 526 75"/><circle cx="332" cy="190" r="156" stroke-dasharray="2 7"/><circle cx="332" cy="190" r="108" stroke-dasharray="1 8"/></g>
+          <g fill="#8df5f2"><circle cx="133" cy="110" r="3"/><circle cx="503" cy="105" r="2.5"/><circle cx="483" cy="285" r="3"/><circle cx="177" cy="286" r="2"/><circle cx="406" cy="55" r="2"/></g>
+          <g fill="#8a9efb"><circle cx="220" cy="67" r="2.5"/><circle cx="553" cy="210" r="2"/><circle cx="271" cy="332" r="2.5"/></g>
+          <circle cx="332" cy="190" r="60" fill="url(#coreGlow)"/>
+          <path d="M332 139 374 163v53l-42 25-43-25v-53z" fill="#0e1a37" stroke="#72e8eb" stroke-width="1.4"/>
+          <path d="m332 151 31 18v40l-31 19-32-19v-40z" fill="url(#coreFill)" opacity=".95"/>
+          <path d="m320 178 12-9 12 9v22l-12 9-12-9z" fill="#132447"/>
+          <path d="m326 184 6-5 7 5v10l-7 5-6-5z" fill="#b9ffff"/>
+          <g fill="#d6ffff"><circle cx="332" cy="135" r="2"/><circle cx="380" cy="190" r="2"/><circle cx="284" cy="190" r="2"/><circle cx="332" cy="246" r="2"/></g>
+          <g stroke="#79e9eb" stroke-width="1" fill="none" opacity=".8"><path d="M146 111h54l22 21"/><path d="M467 111h-54l-23 21"/><path d="M481 285h-66l-19-19"/></g>
+          <g fill="#b3d3ed" font-family="monospace" font-size="9" letter-spacing="1.5"><text x="83" y="100">REASONING</text><text x="468" y="100">GENERATIVE</text><text x="480" y="302">AGENT SYSTEMS</text></g>
+        </svg>
+        <div class="visual-label visual-label-bottom"><span class="visual-pulse"></span> МОДЕЛЬ · ДАННЫЕ · ИНСТРУМЕНТЫ</div>
+      </div>
+    </section>
+
+    <section class="directory" aria-label="Каталог инструментов ИИ">
+      <div class="directory-head">
+        <div class="tabs" role="tablist" aria-label="Тип инструмента">
+          <button class="tab active" id="tab-agents" role="tab" aria-selected="true" aria-controls="panel-agents" data-kind="agents"><span class="tab-icon">✳</span> AI-агенты <span class="tab-count" id="agents-count"></span></button>
+          <button class="tab" id="tab-models" role="tab" aria-selected="false" aria-controls="panel-models" data-kind="models"><span class="tab-icon">◈</span> Языковые модели <span class="tab-count" id="models-count"></span></button>
+        </div>
+        <span class="data-note"><span class="note-icon">↗</span> Цены и характеристики могут меняться</span>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по названию, стране, задаче…" autocomplete="off"><kbd>⌘ K</kbd></label>
+        <label class="filter-box"><span>Страна</span><select id="country-filter"><option value="">Все страны</option></select></label>
+        <label class="filter-box"><span>Назначение и навыки</span><select id="skill-filter"><option value="">Все навыки</option></select></label>
+        <label class="filter-box sort-box"><span>Сортировка</span><select id="sort-select"><option value="input-price">По цене входа</option><option value="output-price">По цене выхода</option><option value="name">По названию</option><option value="country">По стране</option><option value="skill">По навыкам</option><option value="price-budget">Цена: бюджетные сначала</option><option value="price-mid">Цена: средние сначала</option><option value="price-premium">Цена: дорогие сначала</option><option value="price-asc">Цена: от дешёвых к дорогим</option><option value="price-desc" selected>Цена: от дорогих к дешёвым</option><option value="release-new">Сначала новые модели</option><option value="release-old">Сначала старые модели</option></select></label>
+        <button class="sort-toggle" id="sort-toggle" type="button" title="Изменить направление сортировки" aria-label="Изменить направление сортировки">↑↓</button>
+      </div>
+      <div class="toolbar"><label>Максимальная цена API 80/20, USD / млн<input id="max-api-price" type="number" min="0" step="any" placeholder="Без ограничения"></label><label><input id="verified-pricing" type="checkbox"> Только проверенные API-тарифы</label><label>Минимальный контекст<input id="min-context" type="number" min="0" step="1" placeholder="Токенов"></label><label>Возможность<select id="feature-filter"><option value="">Все</option><option value="function-calling">Function calling</option><option value="structured-output">Структурированный вывод</option><option value="reasoning">Рассуждения</option></select></label><label>Модальность входа<select id="modality-filter"><option value="">Все</option><option value="text">Текст</option><option value="image">Изображения</option><option value="audio">Аудио</option><option value="video">Видео</option></select></label></div><div class="toolbar"><label>Разработчик<select id="provider-filter"><option value="">Все разработчики</option></select></label><label>Запуск агента<select id="deployment-filter"><option value="">Любой</option><option value="cloud">Облачный</option><option value="local">Локальный</option><option value="unknown">Нет данных</option></select></label><label>Оплата агента<select id="billing-filter"><option value="">Любая</option><option value="subscription">Подписка</option><option value="usage">За использование</option><option value="one-time">Разовая</option><option value="custom">Индивидуальная</option><option value="unknown">Нет данных</option></select></label><label><input id="free-only" type="checkbox"> Есть бесплатный план</label></div><label class="favorites-filter"><input type="checkbox" id="favorites-only"> Только избранное</label><div class="active-filters" id="active-filters"></div>
+      <div class="table-info"><span id="result-count">Загружаем каталог…</span><button class="reset-button" id="reset-filters" type="button">Сбросить фильтры <span>↺</span></button></div>
+      <div class="table-wrap" id="panel-agents" role="tabpanel" aria-labelledby="tab-agents"><table><thead><tr><th class="name-col">НАЗВАНИЕ</th><th class="price-col">ТАРИФ АГЕНТА <span class="th-help" title="Подписка или оплата использования">i</span></th><th>НАВЫКИ</th><th>ОСНОВНОЕ ПРИМЕНЕНИЕ</th><th class="country-col">СТРАНА</th><th></th></tr></thead><tbody id="agents-body"></tbody></table></div>
+      <div class="table-wrap" id="panel-models" role="tabpanel" aria-labelledby="tab-models" hidden><table><thead><tr><th class="name-col">НАЗВАНИЕ</th><th class="release-col">РЕЛИЗ</th><th class="price-col">ЦЕНА / 1 МЛН ТОКЕНОВ <span class="th-help" title="Ориентир по входным/исходящим токенам API">i</span></th><th>НАВЫКИ</th><th>ОСНОВНОЕ ПРИМЕНЕНИЕ</th><th class="country-col">СТРАНА</th><th></th></tr></thead><tbody id="models-body"></tbody></table></div>
+      <div class="empty-state" id="empty-state" hidden><span class="empty-icon">⌕</span><strong>Ничего не найдено</strong><span>Попробуйте изменить запрос или сбросить фильтры.</span><button id="empty-reset" type="button">Сбросить фильтры</button></div>
+      <footer class="table-footer"><span><span class="status-dot"></span> Статический справочник</span><span id="footer-count"></span></footer>
+    </section>
+    <section class="price-note"><span class="note-symbol">i</span><div><strong>Как читать каталог</strong><p>Ценовые метки и общая сортировка используют профиль P = 0.8 × цена входа + 0.2 × цена выхода, USD за 1 млн токенов: до $1 — бюджетная, до $5 — средняя, выше — дорогая. Это грубая оценка: кэш, длинный контекст, регион и тариф провайдера могут сильно менять итог. Дата указана по первому публичному релизу семейства или версии API; для нескольких моделей точный день поставщик не публикует. В карточке модели раскрываются практические ограничения и варианты сочетаний для архитектуры — проверьте их на своём eval-наборе перед выбором.</p></div></section>
+    <section class="architecture-guide" aria-label="Практические архитектурные схемы">
+      <div class="guide-heading"><span class="eyebrow-line"></span><div><div class="eyebrow">ДЛЯ ПРОЕКТИРОВАНИЯ СИСТЕМ</div><h2>Модель — часть архитектуры.</h2></div></div>
+      <div class="guide-cards">
+        <article class="guide-card"><span class="guide-index">01</span><h3>Каскад по сложности</h3><p>Недорогая модель классифицирует запрос и решает типовые случаи. Флагман получает только неоднозначные или важные задачи; код проверяет формат и инварианты.</p><div class="guide-flow">маленькая → эскалация → сильная</div></article>
+        <article class="guide-card"><span class="guide-index">02</span><h3>Документы с доказательствами</h3><p>Для корпоративных ответов сначала ищите и переранжируйте фрагменты, затем просите LLM отвечать с цитатами. Не полагайтесь на один огромный контекст как на поиск.</p><div class="guide-flow">поиск → reranker → ответ с цитатами</div></article>
+        <article class="guide-card"><span class="guide-index">03</span><h3>Агент с ограниченными правами</h3><p>Дайте модели узкие инструменты, изолированную среду и лимит шагов. Изменения проверяйте тестами; отправку, удаление и расходы подтверждайте отдельно.</p><div class="guide-flow">план → инструменты → тесты → ревью</div></article>
+      </div>
+    </section>
+    <footer class="page-footer"><span>AI COMPASS <span class="footer-sep">/</span> СПРАВОЧНИК ИНСТРУМЕНТОВ</span><span>Сделано для удобного сравнения <span class="footer-spark">✳</span></span></footer>
+  </main>
+  <script type="module" src="app.js"></script>
+<script type="module" src="js/main.js"></script></body>
+</html>

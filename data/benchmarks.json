@@ -1,0 +1,25 @@
+[
+  {
+    "id": "gpt-5-swe-verified-openai-2025-08",
+    "modelId": "models-3",
+    "testName": "SWE-bench",
+    "testVersion": "Verified · подвыборка OpenAI 477/500",
+    "score": 74.9,
+    "unit": "%",
+    "conditions": "Самооценка OpenAI при запуске GPT-5. Исключены 23 из 500 задач, решения которых нестабильно проходили инфраструктуру проверки. Использован короткий промпт с акцентом на тщательную проверку решений. Полная конфигурация доступна в первоисточнике.",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-5-for-developers/",
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "sonnet-4-5-swe-bench-verified-anthropic",
+    "modelId": "models-2",
+    "testName": "SWE-bench Verified",
+    "testVersion": "Полные 500 задач · Anthropic, 200K thinking",
+    "score": 77.2,
+    "unit": "%",
+    "better": "higher",
+    "conditions": "Самооценка Anthropic при выпуске Sonnet 4.5: все 500 задач, среднее 10 прогонов, без test-time compute, бюджет thinking 200K; инструменты bash и редактирование строк, дополнительная инструкция активно использовать инструменты и писать тесты. Методика отличается от подвыборки OpenAI 477/500; результаты не образуют общий рейтинг.",
+    "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-4-5",
+    "verifiedAt": "2026-12-07"
+  }
+]

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Калькулятор API — AI Compass</title><link rel="stylesheet" href="css/tailwind.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="calculator.css"></head>
+<body><header class="topbar"><a class="brand" href="index.html">AI Compass</a><nav aria-label="Навигация"><a href="index.html">Каталог</a> · <a href="calculator.html" aria-current="page">Калькулятор</a></nav></header>
+<main class="page-shell min-w-0"><h1>Калькулятор API</h1><p>Цены в USD за миллион токенов. Кэширование, налоги и дополнительные услуги в расчёт не входят.</p>
+<form id="calculator" class="calculator"><label>Модель<select id="model"><option value="">Ручной тариф</option></select></label><p id="tariff-status" role="status">Загрузка тарифов…</p><div class="fields">
+<label>Входных токенов на запрос<input name="inputTokens" type="number" min="0" step="any" value="100000" required></label>
+<label>Выходных токенов на запрос<input name="outputTokens" type="number" min="0" step="any" value="20000" required></label>
+<label>Цена входа, USD / млн<input name="inputPrice" type="number" min="0" step="any" value="2" required></label>
+<label>Цена выхода, USD / млн<input name="outputPrice" type="number" min="0" step="any" value="8" required></label>
+<label>Запросов в сутки<input name="requests" type="number" min="0" step="any" value="100" required></label>
+<label>Период, дней<input name="days" type="number" min="0" step="any" value="30" required></label></div><button type="submit">Рассчитать</button></form>
+<div id="result" role="status" aria-live="polite"></div></main><script type="module" src="js/calculator.js"></script><script type="module" src="js/main.js"></script></body></html>

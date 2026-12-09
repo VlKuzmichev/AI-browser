@@ -1,0 +1,2277 @@
+[
+  {
+    "name": "Claude Opus 4.8",
+    "vendor": "Anthropic",
+    "icon": "✳",
+    "tone": "amber",
+    "price": "$5 / $25",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 5,
+    "skills": [
+      "Рассуждение",
+      "Код",
+      "Агентность"
+    ],
+    "use": "Сложные задачи, программирование, агентные сценарии и анализ.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель Anthropic с отдельными ставками входящих и исходящих токенов. Подтверждённые характеристики и условия тарифа приведены ниже.",
+    "url": "https://www.anthropic.com/claude/opus",
+    "release": null,
+    "weak": "Высокая стоимость; для простых FAQ и массовой классификации избыточна.",
+    "pair": "Пусть планирует и решает сложные шаги, а извлечение полей, поиск и проверки отдайте дешёвым моделям и коду.",
+    "id": "models-1",
+    "sourceUrl": "https://www.anthropic.com/claude/opus",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 5,
+      "output": 25,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.5,
+      "cacheWrite5m": 6.25,
+      "cacheWrite1h": 10,
+      "batch": {
+        "input": 2.5,
+        "output": 12.5
+      },
+      "conditions": "Стандартный Claude API без fast mode, региональных модификаторов и дополнительных инструментов. Кэш и Batch API имеют отдельные тарифы."
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": 1000000,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "anthropic",
+    "capabilitiesSourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-04",
+    "unverifiedEditorial": {
+      "detail": "Актуальная старшая модель Anthropic для сложной аналитики, программирования и длительной агентной работы."
+    }
+  },
+  {
+    "name": "Claude Sonnet 4.5",
+    "vendor": "Anthropic",
+    "icon": "✳",
+    "tone": "amber",
+    "price": "$3 / $15",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 3,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Зрение"
+    ],
+    "use": "Программирование, агентные задачи и работа с компьютером",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель Anthropic, представленная 29 сентября 2025 года для программирования, агентных задач и работы с компьютером. Сравнительные заявления поставщика относятся к условиям его собственных тестов.",
+    "url": "https://www.anthropic.com/pricing",
+    "release": "2025-09",
+    "weak": "Может быть дорогой при длинных контекстах и повторных агентных циклах; важен контроль вызовов инструментов.",
+    "pair": "Хороший основной агент в связке с поиском по документам, ограниченным набором инструментов и проверкой результата тестами.",
+    "id": "models-2",
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 3,
+      "output": 15,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verifiedAt": "2026-12-06"
+    },
+    "version": null,
+    "releaseDate": "2025-09-29",
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [
+      "sonnet-4-5-swe-bench-verified-anthropic"
+    ],
+    "releaseSourceUrl": "https://www.anthropic.com/news/claude-sonnet-4-5",
+    "releaseVerifiedAt": "2026-12-06",
+    "providerId": "anthropic",
+    "capabilitiesSourceUrl": "https://www.anthropic.com/news/claude-sonnet-4-5",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "GPT-5",
+    "vendor": "OpenAI",
+    "icon": "◉",
+    "tone": "dark",
+    "price": "$1.25 / $10",
+    "priceSub": "Вход / выход · USD за 1 млн токенов",
+    "cost": 3,
+    "skills": [
+      "Рассуждение",
+      "Код",
+      "Мультимодальность"
+    ],
+    "use": "Универсальные задачи, разработка, анализ и работа с инструментами.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель OpenAI общего назначения с режимом углублённого рассуждения и поддержкой мультимодальных сценариев.",
+    "url": "https://openai.com/api/pricing/",
+    "release": "2025-08",
+    "weak": "Глубокое рассуждение повышает задержку и расход; короткие шаблонные задачи часто дешевле поручить mini/nano.",
+    "pair": "Используйте как решатель трудных шагов, а GPT-5 mini/nano — для маршрутизации, извлечения и повторной проверки.",
+    "id": "models-3",
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 1.25,
+      "output": 10,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5",
+      "verifiedAt": "2026-12-07",
+      "cachedInput": 0.125
+    },
+    "version": "gpt-5-2025-08-07",
+    "releaseDate": "2025-08-07",
+    "contextTokens": 400000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "reasoning"
+    ],
+    "useCases": [
+      "code",
+      "reasoning"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [
+      "gpt-5-swe-verified-openai-2025-08"
+    ],
+    "releaseSourceUrl": "https://openai.com/index/introducing-gpt-5-for-developers/",
+    "releaseVerifiedAt": "2026-12-06",
+    "providerId": "openai",
+    "unverifiedPricing": {
+      "price": "$1.25 / $10",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 1.25,
+      "output": 10,
+      "sourceUrl": "https://openai.com/api/pricing/"
+    },
+    "status": "deprecated",
+    "capabilitiesSourceUrl": "https://developers.openai.com/api/docs/models/gpt-5",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "GPT-5 mini",
+    "vendor": "OpenAI",
+    "icon": "◉",
+    "tone": "dark",
+    "price": "$0.25 / $2",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 0.25,
+    "skills": [
+      "Скорость",
+      "Код",
+      "Инструменты"
+    ],
+    "use": "Экономичные массовые запросы, структурирование и задачи с инструментами.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель OpenAI для хорошо определённых задач. Контекст, максимальный вывод и ставки API приведены в проверенных полях карточки.",
+    "url": "https://openai.com/api/pricing/",
+    "release": "2025-08",
+    "weak": "Сравнимый тест, подтверждающий отставание от флагманов на редких задачах, не приведён. Критические ответы требуют проверки.",
+    "pair": "Эффективен как первый проход в каскаде: mini решает типовые случаи, флагман получает только низкоуверенные.",
+    "id": "models-4",
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.25,
+      "output": 2,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5-mini",
+      "verifiedAt": "2026-12-06"
+    },
+    "version": "gpt-5-mini-2025-08-07",
+    "releaseDate": "2025-08-07",
+    "contextTokens": 400000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "status": "deprecated",
+    "capabilitiesSourceUrl": "https://developers.openai.com/api/docs/models/gpt-5-mini",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "releaseSourceUrl": "https://openai.com/index/introducing-gpt-5-for-developers/",
+    "releaseVerifiedAt": "2026-12-06",
+    "providerId": "openai",
+    "unverifiedEditorial": {
+      "weak": "Для редких, неоднозначных задач уступает флагманам; критические решения требуют проверки.",
+      "detail": "Более компактная и быстрая модель для хорошо определённых задач с меньшей стоимостью запроса."
+    }
+  },
+  {
+    "name": "Gemini 2.5 Pro",
+    "vendor": "Google DeepMind",
+    "icon": "✦",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Рассуждения",
+      "Мультимодальный вход"
+    ],
+    "use": "Историческая запись: мультимодальный анализ и рассуждения",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Историческая модель Gemini 2.5 с мультимодальным входом и текстовым выходом. Прямой идентификатор API перенаправляется на другую модель; проверьте миграцию перед использованием.",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "release": null,
+    "weak": "Идентификатор автоматически перенаправляется на модель другого поколения. Тариф и поведение замены требуют отдельной проверки.",
+    "pair": "Для нового приложения выберите явную актуальную версию и проверьте миграцию вызовов инструментов и настроек рассуждения.",
+    "id": "models-5",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "verifiedAt": null
+    },
+    "version": "gemini-2.5-pro",
+    "releaseDate": null,
+    "contextTokens": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [
+      "reasoning",
+      "documents",
+      "code"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "google-deepmind",
+    "unverifiedPricing": {
+      "price": "$1.25 / $10",
+      "priceSub": "Ввод / вывод · до 200 тыс. токенов",
+      "input": 1.25,
+      "output": 10,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "unverifiedRelease": "2025-03",
+    "unverifiedEditorial": {
+      "weak": "Качество может снижаться на задачах с точными инструкциями и очень длинной историей; стоимость зависит от размера запроса."
+    },
+    "status": "deprecated",
+    "statusNotes": "Устаревшая модель. По документации Google запросы автоматически направляются на Gemini 3.8 Flash по тарифу замены. Исторические характеристики ниже не гарантируют свойства фактически обслуживающей запрос модели.",
+    "statusSourceUrl": "https://aistudio.google.com/docs/models/gemini-2.5-pro",
+    "statusVerifiedAt": "2026-12-07",
+    "capabilitiesSourceUrl": "https://aistudio.google.com/docs/models/gemini-2.5-pro",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "contextNotes": "Исторический лимит входа Gemini 2.5. Идентификатор API перенаправляется на другую модель; её текущие лимиты нужно проверить отдельно."
+  },
+  {
+    "name": "Gemini 2.5 Flash",
+    "vendor": "Google DeepMind",
+    "icon": "✦",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Рассуждения",
+      "Мультимодальный вход"
+    ],
+    "use": "Историческая запись: мультимодальный анализ и рассуждения",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Историческая модель Gemini 2.5 с мультимодальным входом и текстовым выходом. Прямой идентификатор API перенаправляется на другую модель; проверьте миграцию перед использованием.",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "release": null,
+    "weak": "Идентификатор автоматически перенаправляется на модель другого поколения. Тариф и поведение замены требуют отдельной проверки.",
+    "pair": "Для нового приложения выберите явную актуальную версию и проверьте миграцию вызовов инструментов и настроек рассуждения.",
+    "id": "models-6",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "verifiedAt": null
+    },
+    "version": "gemini-2.5-flash",
+    "releaseDate": null,
+    "contextTokens": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [
+      "reasoning",
+      "documents",
+      "code"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "google-deepmind",
+    "unverifiedPricing": {
+      "price": "$0.30 / $2.50",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 0.3,
+      "output": 2.5,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "unverifiedRelease": "2025-06",
+    "unverifiedEditorial": {
+      "weak": "Не лучший выбор для самых сложных многошаговых рассуждений и строгого следования тонким ограничениям."
+    },
+    "status": "deprecated",
+    "statusNotes": "Устаревшая модель. По документации Google запросы автоматически направляются на Gemini 3.5 Flash-Lite по тарифу замены. Исторические характеристики ниже не гарантируют свойства фактически обслуживающей запрос модели.",
+    "statusSourceUrl": "https://aistudio.google.com/docs/models/gemini-2.5-flash",
+    "statusVerifiedAt": "2026-12-07",
+    "capabilitiesSourceUrl": "https://aistudio.google.com/docs/models/gemini-2.5-flash",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "contextNotes": "Исторический лимит входа Gemini 2.5. Идентификатор API перенаправляется на другую модель; её текущие лимиты нужно проверить отдельно."
+  },
+  {
+    "name": "Grok 4",
+    "vendor": "xAI",
+    "icon": "𝕏",
+    "tone": "dark",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Рассуждение",
+      "Код",
+      "Поиск в сети"
+    ],
+    "use": "Историческая запись снятой модели",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Историческая запись Grok 4. Подтверждённый ранее статус снятия модели указан отдельно; характеристики модели-замены не присваиваются этой записи.",
+    "url": "https://docs.x.ai/docs/models",
+    "release": null,
+    "weak": "Доступность и качество поиска зависят от подключённых источников; веб-ответам нужны ссылки и проверка свежести.",
+    "pair": "Для мониторинга новостей соединяйте веб-поиск с дедупликацией и временными метками, затем просите модель синтезировать только найденные источники.",
+    "id": "models-7",
+    "sourceUrl": "https://docs.x.ai/docs/models",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://docs.x.ai/docs/models",
+      "verifiedAt": null
+    },
+    "version": "grok-4-0709",
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "xai",
+    "unverifiedPricing": {
+      "price": "$3 / $15",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 3,
+      "output": 15,
+      "sourceUrl": "https://docs.x.ai/docs/models"
+    },
+    "unverifiedRelease": "2025-07",
+    "status": "retired",
+    "statusSourceUrl": "https://docs.grok.com/developers/migration/may-15-retirement",
+    "statusVerifiedAt": "2026-12-07",
+    "statusNotes": "Исходный grok-4-0709 выведен из API 15 мая 2026. Старый идентификатор перенаправляет запросы на grok-4.3 с другим тарифом. Цена замены не является ценой исходного Grok 4.",
+    "unverifiedEditorial": {
+      "detail": "Модель xAI с режимом рассуждения и поиском актуальной информации, доступным через инструменты и API.",
+      "use": "Сложные вопросы, программирование и актуальная информация из сети."
+    }
+  },
+  {
+    "name": "DeepSeek V4.1 Flash",
+    "vendor": "DeepSeek",
+    "icon": "◌",
+    "tone": "blue",
+    "price": "$0.3 / $1.2",
+    "priceSub": "Пиковый тариф · ввод / вывод за 1 млн · без кэша",
+    "cost": 0.3,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Зрение",
+      "Инструменты"
+    ],
+    "use": "Экономичные запросы, мультимодальные задачи и программирование.",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Модель DeepSeek с мультимодальным входом и вызовом инструментов. Для кэшированного входа и внепиковых часов предусмотрены отдельные ставки.",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "release": null,
+    "weak": "Данные API могут обрабатываться вне вашей юрисдикции; для чувствительных данных отдельно оцените размещение и условия хранения.",
+    "pair": "Сильный бюджетный исполнитель в кодовых агентах; добавьте изолированную среду, тесты и отдельную модель-критика для изменений.",
+    "id": "models-8",
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.3,
+      "output": 1.2,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.006,
+      "offPeak": {
+        "input": 0.15,
+        "output": 0.6,
+        "cachedInput": 0.003
+      },
+      "conditions": "Базовое сравнение использует пиковый тариф без кэша. Вне пиковых часов действует половина цены. Часы и праздничные исключения указаны в документации."
+    },
+    "version": "DeepSeek-V4.1-Flash-1017",
+    "releaseDate": null,
+    "contextTokens": 1000000,
+    "maxOutputTokens": 384000,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "deepseek",
+    "capabilitiesSourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-09",
+    "unverifiedEditorial": {
+      "detail": "Актуальная быстрая модель DeepSeek с мультимодальной поддержкой и вызовом инструментов. Входные токены кэша дешевле; вне пиковых часов действует сниженный тариф."
+    }
+  },
+  {
+    "name": "Qwen3.8 Max",
+    "vendor": "Alibaba Cloud",
+    "icon": "Q",
+    "tone": "amber",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [],
+    "use": "Назначение точной версии не подтверждено",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Исходная запись Qwen3.8 Max. Доступный обзор Alibaba Cloud не подтверждает этот точный идентификатор; консоль показывает только загрузку. Версия и характеристики требуют отдельной проверки.",
+    "url": "https://modelstudio.alibabacloud.com/",
+    "release": null,
+    "weak": "Точный идентификатор и свойства этой записи не подтверждены доступными источниками.",
+    "pair": "Доступность весов и самостоятельного развёртывания этой версии не подтверждена. Перед выбором размещения проверьте документацию поставщика.",
+    "id": "models-9",
+    "sourceUrl": "https://modelstudio.alibabacloud.com/",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://modelstudio.alibabacloud.com/",
+      "verifiedAt": null
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "alibaba-cloud",
+    "unverifiedPricing": {
+      "price": "$2 / $6",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 2,
+      "output": 6,
+      "sourceUrl": "https://modelstudio.alibabacloud.com/"
+    },
+    "unverifiedRelease": "2026-08",
+    "unverifiedCapabilities": {
+      "detail": "Флагманская модель Qwen для программирования, рассуждений и агентных задач. Доступна через Alibaba Cloud Model Studio.",
+      "use": "Разработка, анализ данных и автономные многошаговые рабочие процессы.",
+      "skills": [
+        "Код",
+        "Рассуждение",
+        "Агентность",
+        "Длинный контекст"
+      ],
+      "features": [],
+      "contextTokens": null,
+      "maxOutputTokens": null,
+      "modalities": {
+        "input": [],
+        "output": []
+      }
+    }
+  },
+  {
+    "name": "Kimi K3",
+    "vendor": "Moonshot AI",
+    "icon": "月",
+    "tone": "violet",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Агентность",
+      "Длинный контекст"
+    ],
+    "use": "Сложное рассуждение, программирование и агентные сценарии.",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Модель Moonshot AI с контекстом до 1 млн токенов, нативным зрением и настройкой глубины рассуждения.",
+    "url": "https://forum.moonshot.ai/t/kimi-k3-is-here-our-most-capable-model/480",
+    "release": null,
+    "weak": "Числовые ставки API в каталоге не подтверждены. Стоимость длинных генераций нельзя оценить без актуального тарифа.",
+    "pair": "Для кодовых сессий повторно используйте кэш контекста; поиск делайте отдельным retrieval-шагом, затем передавайте компактные выдержки на синтез.",
+    "id": "models-10",
+    "sourceUrl": "https://forum.moonshot.ai/t/kimi-k3-is-here-our-most-capable-model/480",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://forum.moonshot.ai/t/kimi-k3-is-here-our-most-capable-model/480",
+      "verifiedAt": null
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": 1048576,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "moonshot-ai",
+    "unverifiedPricing": {
+      "price": "$3 / $15",
+      "priceSub": "Ввод без кэша / вывод · кэш $0.30",
+      "input": 3,
+      "output": 15,
+      "sourceUrl": "https://forum.moonshot.ai/t/kimi-k3-is-here-our-most-capable-model/480"
+    },
+    "unverifiedRelease": "2026-07",
+    "capabilitiesSourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Kimi K3.1 Pro",
+    "vendor": "Moonshot AI",
+    "icon": "月",
+    "tone": "violet",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Агентность",
+      "Длинный контекст"
+    ],
+    "use": "Профессиональное программирование, исследование и многошаговые задачи.",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Актуальная Pro-версия семейства Kimi K3. Точную цену токенов сверяйте в API-консоли Moonshot перед планированием бюджета.",
+    "url": "https://platform.moonshot.ai/docs",
+    "release": null,
+    "weak": "Тариф и доступность API могут различаться; перед оценкой себестоимости проверьте консоль и лимиты.",
+    "pair": "Подходит как сильный планировщик для длинного coding/knowledge workflow; исполнение дробите на проверяемые задачи с тестами.",
+    "id": "models-11",
+    "sourceUrl": "https://platform.moonshot.ai/docs",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://platform.moonshot.ai/docs",
+      "verifiedAt": null
+    },
+    "version": "kimi-k3.1-pro",
+    "releaseDate": null,
+    "contextTokens": 1048576,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "reasoning",
+      "function-calling",
+      "structured-output"
+    ],
+    "useCases": [
+      "code",
+      "reasoning",
+      "documents"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "moonshot-ai",
+    "unverifiedPricing": {
+      "price": "См. тариф API",
+      "priceSub": "Тариф зависит от API-плана и кэширования",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://platform.moonshot.ai/docs"
+    },
+    "unverifiedRelease": "2026-10",
+    "capabilitiesSourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "GLM-5.1",
+    "vendor": "Z.ai (Zhipu AI)",
+    "icon": "智",
+    "tone": "teal",
+    "price": "$1.40 / $4.40",
+    "priceSub": "Вход / выход · USD за 1 млн токенов",
+    "cost": 2,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Инструменты",
+      "Мультиязычность"
+    ],
+    "use": "Программирование, рассуждения и текстовые агентные задачи",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Текстовая модель Z.ai для программирования и длительных агентных задач. Поддерживает рассуждения, вызов инструментов и структурированный вывод.",
+    "url": "https://docs.z.ai/guides/llm/glm-5.1",
+    "release": null,
+    "weak": "Сопоставимых тестов, позволяющих выбрать модель для короткого чата или длительной инженерной задачи, в каталоге нет.",
+    "pair": "Запускайте в harness с терминалом, тестами и лимитом времени; для обычных шагов используйте более дешёвый GLM/малую модель.",
+    "id": "models-12",
+    "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 1.4,
+      "output": 4.4,
+      "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
+      "verifiedAt": "2026-12-07",
+      "cachedInput": 0.26,
+      "conditions": "USD за миллион токенов. Хранение кэша временно бесплатно; встроенный веб-поиск оплачивается отдельно."
+    },
+    "version": "glm-5.1",
+    "releaseDate": null,
+    "contextTokens": 200000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "reasoning",
+      "function-calling",
+      "structured-output"
+    ],
+    "useCases": [
+      "code",
+      "reasoning",
+      "text"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "z-ai-zhipu-ai",
+    "unverifiedPricing": {
+      "price": "См. тариф API",
+      "priceSub": "Цены зависят от API-плана",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://docs.z.ai/"
+    },
+    "unverifiedRelease": "2026-04",
+    "unverifiedEditorial": {
+      "weak": "Модель особенно оптимизирована под долгие инженерные траектории; нерациональна для простого чата и коротких массовых запросов."
+    },
+    "contextNotes": "Поставщик указывает 200K входного контекста и 128K максимального вывода; значения в каталоге раскрыты как десятичные тысячи и миллионы.",
+    "capabilitiesSourceUrl": "https://docs.z.ai/guides/llm/glm-5.1",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "MiniMax M3",
+    "vendor": "MiniMax",
+    "icon": "M",
+    "tone": "rose",
+    "price": "$0.30 / $1.20",
+    "priceSub": "Стандарт до 512k входа · USD за 1 млн токенов",
+    "cost": 0.48,
+    "skills": [
+      "Код",
+      "Мультимодальность",
+      "Агентность"
+    ],
+    "use": "Программирование с мультимодальным входом",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "MiniMax-M3 присутствует в официальном списке доступных моделей как мультимодальная модель для программирования с контекстом 1M. Тариф проверен отдельно; характеристики M4 на эту запись не переносятся.",
+    "url": "https://platform.minimax.io/docs/faq/models.md",
+    "release": null,
+    "weak": "Подписка и API имеют разные условия; токеновую стоимость нельзя вывести из месячного плана без профиля использования.",
+    "pair": "Сильна для длинных multimodal/coding задач; сократите видео до релевантных кадров, храните промежуточные результаты вне контекста.",
+    "id": "models-13",
+    "sourceUrl": "https://platform.minimaxi.com/subscribe/coding-plan",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.3,
+      "output": 1.2,
+      "sourceUrl": "https://platform.minimax.io/docs/pricing/overview",
+      "verifiedAt": "2026-12-07",
+      "cachedInput": 0.06,
+      "conditions": "Стандартный режим до 512k входных токенов с опубликованной скидкой. Выше 512k: вход $0.60, выход $2.40, кэш $0.12 за миллион. Priority стоит в 1.5 раза дороже. Каталог использует стандартный режим."
+    },
+    "version": "MiniMax-M3",
+    "releaseDate": null,
+    "contextTokens": 1000000,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "minimax",
+    "unverifiedPricing": {
+      "price": "По плану / API",
+      "priceSub": "Тариф зависит от продукта и региона",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://platform.minimaxi.com/subscribe/coding-plan"
+    },
+    "unverifiedRelease": "2026-06",
+    "contextNotes": "Официальный список обозначает контекст как 1M; точный двоичный лимит не указан.",
+    "capabilitiesSourceUrl": "https://platform.minimax.io/docs/faq/models.md",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Mistral Large",
+    "vendor": "Mistral AI",
+    "icon": "M",
+    "tone": "rose",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [],
+    "use": "Назначение конкретной версии не подтверждено",
+    "country": "Франция",
+    "flag": "🇫🇷",
+    "detail": "Исходная запись семейства Mistral Large без установленной версии. Характеристики разных поколений нельзя переносить на эту запись; для версии Large 3 есть отдельная карточка.",
+    "url": "https://mistral.ai/pricing",
+    "release": null,
+    "weak": "Версия модели не установлена. Нельзя подтвердить контекст, модальности, размещение, тариф или доступность этой записи.",
+    "pair": "Сначала установите точный идентификатор модели API, затем сравнивайте характеристики и стоимость.",
+    "id": "models-14",
+    "sourceUrl": "https://mistral.ai/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://mistral.ai/pricing",
+      "verifiedAt": null
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "mistral-ai",
+    "unverifiedPricing": {
+      "price": "€2 / €6",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://mistral.ai/pricing"
+    },
+    "unverifiedRelease": "2024-02",
+    "unverifiedEditorial": {
+      "weak": "По сравнению с новыми версиями Large 3/Medium 3.5 может уступать в сложном коде и мультимодальности.",
+      "detail": "Флагманская модель французского поставщика Mistral AI для корпоративных приложений, программирования и многоязычных задач.",
+      "use": "Корпоративные сценарии, код и задачи с требованиями к размещению в ЕС.",
+      "skills": [
+        "Европейский провайдер",
+        "Код",
+        "Мультиязычность"
+      ],
+      "pair": "Если модель нужна из-за европейской экосистемы, проверьте актуальный маршрут в Mistral API; для высокой нагрузки сравните Large 3 и Small 4."
+    }
+  },
+  {
+    "name": "Llama 4 Maverick",
+    "vendor": "Meta",
+    "icon": "∞",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Открытые веса",
+      "Мультимодальность",
+      "Self-host"
+    ],
+    "use": "Развёртывание в собственной инфраструктуре и мультимодальные приложения.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель Meta с текстовым и графическим входом и текстовым выходом. Официальный репозиторий публикует веса Safetensors под лицензией Llama 4; условия лицензии проверяйте отдельно.",
+    "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "release": null,
+    "weak": "Результат и цена сильно зависят от хостера, квантования и доступной памяти; проверьте лицензию для своего сценария.",
+    "pair": "Подходит для контроля данных: размещайте в своей инфраструктуре и дополните RAG, защитой от prompt injection и нагрузочными тестами.",
+    "id": "models-15",
+    "sourceUrl": "https://www.llama.com/",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://www.llama.com/",
+      "verifiedAt": null
+    },
+    "version": "Llama-4-Maverick-17B-128E-Instruct",
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "meta",
+    "unverifiedPricing": {
+      "price": "Зависит от провайдера",
+      "priceSub": "Открытые веса · API у разных поставщиков",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://www.llama.com/"
+    },
+    "unverifiedRelease": "2025-04",
+    "capabilitiesSourceUrl": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Command A",
+    "vendor": "Cohere",
+    "icon": "C",
+    "tone": "teal",
+    "price": "$2.50 / $10",
+    "priceSub": "Вход / выход · USD за 1 млн токенов",
+    "cost": 4,
+    "skills": [
+      "RAG",
+      "Инструменты",
+      "Корпоративная"
+    ],
+    "use": "Поиск по корпоративным документам, RAG и агентные бизнес-задачи.",
+    "country": "Канада",
+    "flag": "🇨🇦",
+    "detail": "Модель Cohere для корпоративных агентов, вызова инструментов и RAG. Официальная карточка описывает многоязычные сценарии.",
+    "url": "https://cohere.com/pricing",
+    "release": null,
+    "weak": "Сравнение с универсальными мультимодальными помощниками не подтверждено тестами. Проверьте нужные модальности и качество на своих документах.",
+    "pair": "Соединяйте с Cohere Embed/Rerank и проверяемым RAG: сначала точный поиск, затем ответ с цитатами из разрешённых источников.",
+    "id": "models-16",
+    "sourceUrl": "https://cohere.com/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 2.5,
+      "output": 10,
+      "sourceUrl": "https://docs.cohere.com/docs/command-a",
+      "verifiedAt": "2026-12-07"
+    },
+    "version": "command-a-03-2025",
+    "releaseDate": null,
+    "contextTokens": 256000,
+    "maxOutputTokens": 8000,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [
+      "function-calling",
+      "structured-output"
+    ],
+    "useCases": [
+      "rag",
+      "documents",
+      "text"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "cohere",
+    "unverifiedPricing": {
+      "price": "$2.50 / $10",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 2.5,
+      "output": 10,
+      "sourceUrl": "https://cohere.com/pricing"
+    },
+    "unverifiedRelease": "2025-03",
+    "capabilitiesSourceUrl": "https://docs.cohere.com/docs/command-a",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "unverifiedEditorial": {
+      "weak": "Сильнее всего раскрывается в корпоративном поиске; для универсального мультимодального помощника есть более подходящие варианты."
+    }
+  },
+  {
+    "name": "Claude Opus 5.5",
+    "vendor": "Anthropic",
+    "icon": "✳",
+    "tone": "amber",
+    "price": "$4 / $20",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 4,
+    "skills": [
+      "Код",
+      "Агентность",
+      "Рассуждение",
+      "Зрение"
+    ],
+    "use": "Сложная разработка, длительные агентные задачи и профессиональная аналитика.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель семейства Claude 5.5. Входящие и исходящие токены тарифицируются отдельно; условия кэширования и batch указаны в карточке.",
+    "url": "https://www.anthropic.com/claude/opus",
+    "release": null,
+    "weak": "Дорог для фоновых простых шагов; длинные цепочки инструментов требуют лимитов бюджета и остановки циклов.",
+    "pair": "Используйте как планировщик/ревьюер, а дешёвую модель — как исполнитель типовых подзадач; итог подтверждайте тестами и схемами.",
+    "id": "models-17",
+    "sourceUrl": "https://www.anthropic.com/claude/opus",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 4,
+      "output": 20,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.2,
+      "cacheWrite5m": 5,
+      "cacheWrite1h": 8,
+      "batch": {
+        "input": 2,
+        "output": 10
+      },
+      "conditions": "Стандартный Claude API без fast mode, региональных модификаторов и дополнительных инструментов. Кэш и Batch API имеют отдельные тарифы."
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": 1000000,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "anthropic",
+    "capabilitiesSourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-09",
+    "unverifiedEditorial": {
+      "detail": "Флагман Anthropic для многошаговой разработки, агентов и сложной офисной работы. Входящие и исходящие токены тарифицируются отдельно."
+    }
+  },
+  {
+    "name": "Claude Sonnet 5.5",
+    "vendor": "Anthropic",
+    "icon": "✳",
+    "tone": "amber",
+    "price": "$2 / $10",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 2,
+    "skills": [
+      "Код",
+      "Агентность",
+      "Документы",
+      "Зрение"
+    ],
+    "use": "Повседневное программирование, исправление ошибок и подготовка документов.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель семейства Claude 5.5. Подтверждённые возможности и отдельные ставки входа, выхода и кэширования приведены ниже.",
+    "url": "https://www.anthropic.com/claude-sonnet-5-5",
+    "release": null,
+    "weak": "Для массовых коротких задач может быть дороже необходимого; ответы с фактами требуют источников.",
+    "pair": "Подходит как основной агент с RAG, браузером или MCP-инструментами; дорогую Opus оставьте для эскалации сложных случаев.",
+    "id": "models-18",
+    "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 2,
+      "output": 10,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.1,
+      "cacheWrite5m": 2.5,
+      "cacheWrite1h": 4,
+      "batch": {
+        "input": 1,
+        "output": 5
+      },
+      "conditions": "Стандартный Claude API без fast mode, региональных модификаторов и дополнительных инструментов. Кэш и Batch API имеют отдельные тарифы."
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": 1000000,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "anthropic",
+    "capabilitiesSourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-09",
+    "unverifiedEditorial": {
+      "detail": "Быстрая модель семейства Claude 5.5 для повседневных задач, кода и рабочих документов."
+    }
+  },
+  {
+    "name": "GPT-5.4",
+    "vendor": "OpenAI",
+    "icon": "◉",
+    "tone": "dark",
+    "price": "$2.50 / $15",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 2.5,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Компьютерное управление",
+      "Мультимодальность"
+    ],
+    "use": "Сложная профессиональная работа, программирование и управление приложениями.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Флагманская модель для профессиональных задач и работы с инструментами, включая управление компьютером.",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.4",
+    "release": null,
+    "weak": "Длинный контекст и компьютерные инструменты повышают стоимость; UI-автоматизация остаётся чувствительной к изменению интерфейса.",
+    "pair": "Для сквозного workflow соединяйте с проверяемыми API/компьютерными инструментами, журналом действий и подтверждением критических операций.",
+    "id": "models-19",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 2.5,
+      "output": 15,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.25,
+      "conditions": "Стандартный текстовый API-тариф, без региональных надбавок и дополнительных инструментов. При входе свыше 272 тыс. токенов цена входа умножается на 2, выхода — на 1.5."
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": 1050000,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "openai",
+    "capabilitiesSourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-03"
+  },
+  {
+    "name": "GPT-5.4 mini",
+    "vendor": "OpenAI",
+    "icon": "◉",
+    "tone": "dark",
+    "price": "$0.75 / $4.50",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 0.75,
+    "skills": [
+      "Код",
+      "Скорость",
+      "Компьютерное управление",
+      "Субагенты"
+    ],
+    "use": "Массовая обработка, код и агентные процессы с меньшей стоимостью.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель линейки GPT-5.4 для программирования и агентных задач. Задержка на пользовательской нагрузке в каталоге не измерялась.",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "release": null,
+    "weak": "Пограничные задачи и редкие домены могут требовать эскалации к GPT-5.4.",
+    "pair": "Хорош для субагентов: параллельно извлекайте данные по разделам, затем сводите результат GPT-5.4 с проверкой схемы.",
+    "id": "models-20",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.75,
+      "output": 4.5,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.075,
+      "conditions": "Стандартный текстовый API-тариф, без региональных надбавок и дополнительных инструментов."
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": 400000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "openai",
+    "capabilitiesSourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-03",
+    "unverifiedEditorial": {
+      "detail": "Быстрая компактная модель OpenAI для высоконагруженных задач, программирования и субагентов."
+    }
+  },
+  {
+    "name": "GPT-5.4 nano",
+    "vendor": "OpenAI",
+    "icon": "◉",
+    "tone": "dark",
+    "price": "$0.20 / $1.25",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 0.2,
+    "skills": [
+      "Классификация",
+      "Извлечение данных",
+      "Скорость"
+    ],
+    "use": "Недорогие высокочастотные запросы, классификация и структурирование.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Вариант nano линейки GPT-5.4. Тарифы и поддерживаемые возможности указаны отдельно; сравнительные измерения задержки не приведены.",
+    "url": "https://developers.openai.com/api/docs/models/all",
+    "release": null,
+    "weak": "Не поручайте ему неоднозначную интерпретацию или решения с высокой ценой ошибки без проверки.",
+    "pair": "Используйте для triage и структурирования; валидируйте JSON схемой, а не повторным свободным промптом.",
+    "id": "models-21",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/all",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.2,
+      "output": 1.25,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.02,
+      "conditions": "Стандартный текстовый API-тариф, без региональных надбавок и дополнительных инструментов."
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": 400000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "openai",
+    "capabilitiesSourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-03",
+    "unverifiedEditorial": {
+      "detail": "Самый компактный вариант линейки GPT-5.4 для простых задач, где важны задержка и стоимость."
+    }
+  },
+  {
+    "name": "GPT-6 Luna",
+    "vendor": "OpenAI",
+    "icon": "◉",
+    "tone": "dark",
+    "price": "$0.10 / $0.50",
+    "priceSub": "Ввод / вывод · стандартный тариф за 1 млн токенов",
+    "cost": 0.1,
+    "skills": [
+      "Высокая пропускная способность",
+      "Инструменты",
+      "Компьютерное управление",
+      "Рассуждение"
+    ],
+    "use": "Частые типовые задачи, первичная сортировка, автоматизации и компактные агентные шаги.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Экономичная актуальная модель GPT-6 для сфокусированных задач с большим объёмом запросов. В API поддерживает контекст 1.05 млн токенов и reasoning effort от none до max; встроенные инструменты доступны через Responses API.",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "release": null,
+    "weak": "Пригодность для сложного анализа и редких экспертных вопросов требует собственной оценки; сопоставимых тестов в каталоге нет.",
+    "pair": "Для маршрутизации и извлечения данных проверяйте формат ответа кодом. Выбор модели для эскалации обоснуйте собственным сравнением на целевых задачах.",
+    "id": "models-22",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.1,
+      "output": 0.5,
+      "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.01,
+      "conditions": "Стандартный текстовый API-тариф, без региональных надбавок и дополнительных инструментов. При входе свыше 272 тыс. токенов цена входа и кэша умножается на 2, выхода — на 1.5.",
+      "batch": {
+        "input": 0.05,
+        "output": 0.25
+      }
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "openai",
+    "capabilitiesSourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-09",
+    "unverifiedEditorial": {
+      "weak": "Оптимизирована на эффективность и потоковые типовые задачи; неоднозначный анализ, сложные архитектурные решения и редкие экспертные вопросы лучше эскалировать.",
+      "pair": "Поставьте Luna первым маршрутизатором/исполнителем; при низкой уверенности эскалируйте GPT-6.1 Sol или Astra. Используйте строгую JSON-схему, лимиты инструментов и детерминированную валидацию."
+    }
+  },
+  {
+    "name": "Gemini 3.1 Pro",
+    "vendor": "Google DeepMind",
+    "icon": "✦",
+    "tone": "blue",
+    "price": "$2 / $12",
+    "priceSub": "Стандартный текстовый API · ввод / вывод за 1 млн",
+    "cost": 2,
+    "skills": [
+      "Рассуждение",
+      "Мультимодальность",
+      "Агентность",
+      "Длинный контекст"
+    ],
+    "use": "Мультимодальный анализ, код и сложные задачи с длинным контекстом.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Предварительная версия Gemini для разработки ПО, работы с инструментами и многошаговых агентных задач.",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "release": null,
+    "weak": "Preview-версия и тариф меняются; длинные запросы дороже порога 200 тыс. токенов.",
+    "pair": "Для сложного мультимодального анализа комбинируйте с извлечением нужных кадров/страниц и отдельным поиском по источникам.",
+    "id": "models-23",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 2,
+      "output": 12,
+      "sourceUrl": "https://aistudio.google.com/docs/pricing",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.2,
+      "batch": {
+        "input": 1,
+        "output": 6
+      },
+      "conditions": "Для входа до 200 тыс. токенов. Свыше порога вход $4, выход $18 за млн. Выход включает thinking tokens. Поиск и хранение кэша оплачиваются отдельно."
+    },
+    "version": "gemini-3.1-pro-preview",
+    "releaseDate": null,
+    "contextTokens": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "function-calling"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "google-deepmind",
+    "unverifiedRelease": "2026-02",
+    "capabilitiesSourceUrl": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Gemini 3 Flash",
+    "vendor": "Google DeepMind",
+    "icon": "✦",
+    "tone": "blue",
+    "price": "$0.5 / $3",
+    "priceSub": "Стандартный текстовый API · ввод / вывод за 1 млн",
+    "cost": 0.5,
+    "skills": [
+      "Скорость",
+      "Мультимодальность",
+      "Инструменты"
+    ],
+    "use": "Мультимодальные приложения и обработка запросов",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Предварительная версия Gemini с мультимодальным входом, текстовым выходом и вызовом инструментов.",
+    "url": "https://ai.google.dev/gemini-api/docs/gemini-3",
+    "release": null,
+    "weak": "Preview/API-алиасы могут меняться; не полагайтесь на модель как на единственный слой строгой валидации.",
+    "pair": "Быстрый первый проход для мультимодальных потоков, затем Pro для спорных кейсов и детерминированные проверки для решений.",
+    "id": "models-24",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/gemini-3",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.5,
+      "output": 3,
+      "sourceUrl": "https://aistudio.google.com/docs/pricing",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.05,
+      "batch": {
+        "input": 0.25,
+        "output": 1.5
+      },
+      "freeQuota": true,
+      "conditions": "Базовые ставки для текста, изображений и видео. Аудиовход $1 за млн. Выход включает thinking tokens. Бесплатная квота имеет отдельные ограничения."
+    },
+    "version": "gemini-3-flash-preview",
+    "releaseDate": null,
+    "contextTokens": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "function-calling"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "google-deepmind",
+    "unverifiedRelease": "2025-12",
+    "capabilitiesSourceUrl": "https://aistudio.google.com/docs/models/gemini-3-flash-preview",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "unverifiedEditorial": {
+      "use": "Быстрые мультимодальные приложения и обработка больших потоков запросов."
+    }
+  },
+  {
+    "name": "Gemini 3.1 Flash-Lite",
+    "vendor": "Google DeepMind",
+    "icon": "✦",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Низкая цена",
+      "Скорость",
+      "Агентность"
+    ],
+    "use": "Высокочастотные агентные задачи, перевод и простая обработка данных.",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Мультимодальная модель для частых небольших задач и извлечения данных. Поставщик позиционирует её для приложений с ограничениями задержки и стоимости.",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "release": null,
+    "weak": "Пригодность для открытого планирования требует собственной оценки; сопоставимых тестов в каталоге нет.",
+    "pair": "Хорош для большого потока: маршрутизация и извлечение на Lite, эскалация низкой уверенности на Gemini Pro.",
+    "id": "models-25",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "verifiedAt": null
+    },
+    "version": "gemini-3.1-flash-lite",
+    "releaseDate": null,
+    "contextTokens": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "google-deepmind",
+    "unverifiedPricing": {
+      "price": "$0.25 / $1.50",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 0.25,
+      "output": 1.5,
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "unverifiedRelease": "2026-05",
+    "unverifiedEditorial": {
+      "weak": "Лучше для ограниченных типовых задач, чем для открытого сложного планирования."
+    },
+    "capabilitiesSourceUrl": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Grok 4.6",
+    "vendor": "xAI",
+    "icon": "𝕏",
+    "tone": "dark",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [],
+    "use": "Назначение версии требует проверки",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Исходная запись Grok 4.6. Текущая обзорная страница поставщика описывает Grok 4.7; отдельные характеристики этой версии не подтверждены.",
+    "url": "https://docs.x.ai/developers/pricing",
+    "release": null,
+    "weak": "Характеристики и тариф Grok 4.6 не подтверждены. Данные Grok 4.7 на эту запись не переносятся.",
+    "pair": "Для конкурентной/новостной аналитики соедините поиск с фиксацией URL и дат публикации, затем сформируйте ответ только из проверенных материалов.",
+    "id": "models-26",
+    "sourceUrl": "https://docs.x.ai/developers/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://docs.x.ai/developers/pricing",
+      "verifiedAt": null
+    },
+    "version": null,
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "xai",
+    "unverifiedPricing": {
+      "price": "$2 / $6",
+      "priceSub": "Ввод / вывод · базовый контекст",
+      "input": 2,
+      "output": 6,
+      "sourceUrl": "https://docs.x.ai/developers/pricing"
+    },
+    "unverifiedRelease": "2026-08",
+    "unverifiedEditorial": {
+      "weak": "Уточняйте повышенный тариф для длинного контекста; актуальный веб-поиск нужно проверять по источникам."
+    },
+    "unverifiedCapabilities": {
+      "detail": "Флагман xAI с настраиваемым рассуждением и окном контекста до 500 тыс. токенов. Для длинного контекста тариф может отличаться.",
+      "use": "Код, сложные вопросы и агентные сценарии с большим контекстом.",
+      "skills": [
+        "Код",
+        "Рассуждение",
+        "Инструменты",
+        "Длинный контекст"
+      ],
+      "contextTokens": null,
+      "maxOutputTokens": null,
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "features": []
+    }
+  },
+  {
+    "name": "Grok 4.7",
+    "vendor": "xAI",
+    "icon": "𝕏",
+    "tone": "dark",
+    "price": "$2 / $6",
+    "priceSub": "Вход / выход · USD за 1 млн токенов",
+    "cost": 2.8,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Инструменты",
+      "Длинный контекст"
+    ],
+    "use": "Программирование и агентные задачи",
+    "country": "США",
+    "flag": "🇺🇸",
+    "detail": "Модель Grok 4.7 для программирования и агентных задач с настраиваемым рассуждением. Доступ к актуальным событиям требует включённых инструментов поиска.",
+    "url": "https://x.ai/news/grok-4-7",
+    "release": null,
+    "weak": "Для оценки бюджета используйте подтверждённые ставки каталога и условия поставщика. Надбавка за длинный контекст для этой записи не подтверждена.",
+    "pair": "Сильный вариант для многошаговой разработки: дайте репозиторий и тесты, ограничьте права, а итог проверьте независимым CI.",
+    "id": "models-27",
+    "sourceUrl": "https://x.ai/news/grok-4-7",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 2,
+      "output": 6,
+      "sourceUrl": "https://docs.grok.com/developers/models",
+      "verifiedAt": "2026-12-07",
+      "conditions": "Стандартная токенная цена. Поиск и другие серверные инструменты оплачиваются отдельно."
+    },
+    "version": "grok-4.7",
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [
+      "reasoning",
+      "function-calling"
+    ],
+    "useCases": [
+      "code",
+      "text"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "xai",
+    "unverifiedPricing": {
+      "price": "$2 / $6",
+      "priceSub": "Ввод / вывод · базовый контекст",
+      "input": 2,
+      "output": 6,
+      "sourceUrl": "https://x.ai/news/grok-4-7"
+    },
+    "unverifiedRelease": "2026-09",
+    "capabilitiesSourceUrl": "https://docs.grok.com/developers/models",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "unverifiedEditorial": {
+      "use": "Многочасовые агентные задачи, разработка и профессиональная работа."
+    }
+  },
+  {
+    "name": "Mistral Large 3",
+    "vendor": "Mistral AI",
+    "icon": "M",
+    "tone": "rose",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Открытые веса",
+      "Код",
+      "Мультимодальность"
+    ],
+    "use": "Мультимодальные приложения и программирование",
+    "country": "Франция",
+    "flag": "🇫🇷",
+    "detail": "Мультимодальная модель Mistral с архитектурой MoE и лицензией Apache 2.0. Помечена поставщиком как устаревшая.",
+    "url": "https://docs.mistral.ai/inference/pricing",
+    "release": null,
+    "weak": "Самостоятельный запуск требует серьёзной инфраструктуры; качество локального варианта зависит от квантизации.",
+    "pair": "Выбирайте для контроля размещения и открытых весов; добавьте собственный RAG и оцените стоимость GPU против managed API.",
+    "id": "models-28",
+    "sourceUrl": "https://docs.mistral.ai/inference/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://docs.mistral.ai/inference/pricing",
+      "verifiedAt": null
+    },
+    "version": "mistral-large-2512",
+    "releaseDate": null,
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "mistral-ai",
+    "unverifiedPricing": {
+      "price": "$0.50 / $1.50",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 0.5,
+      "output": 1.5,
+      "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+    },
+    "unverifiedRelease": "2025-12",
+    "status": "deprecated",
+    "statusNotes": "Поставщик пометил модель устаревшей с 31 октября 2026 года.",
+    "statusSourceUrl": "https://docs.mistral.ai/models/mistral-large-3-25-12",
+    "statusVerifiedAt": "2026-12-07",
+    "capabilitiesSourceUrl": "https://docs.mistral.ai/models/mistral-large-3-25-12",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "unverifiedEditorial": {
+      "use": "Мультимодальные и корпоративные приложения, код и развёртывание в ЕС."
+    }
+  },
+  {
+    "name": "Mistral Medium 3.5",
+    "vendor": "Mistral AI",
+    "icon": "M",
+    "tone": "rose",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "cost": null,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Агентность"
+    ],
+    "use": "Программирование, рассуждения и рабочие приложения",
+    "country": "Франция",
+    "flag": "🇫🇷",
+    "detail": "Плотная модель с мультимодальным входом, объединяющая выполнение инструкций, рассуждения и программирование. Поставщик указывает 128 млрд параметров и лицензию Modified MIT.",
+    "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
+    "release": null,
+    "weak": "Модель устарела с 2026-10-31. Сравнимых тестов с текущими моделями и подтверждённого тарифа в каталоге нет.",
+    "pair": "Для новой интеграции проверьте рекомендованную поставщиком замену и повторно оцените качество на своих задачах.",
+    "id": "models-29",
+    "sourceUrl": "https://docs.mistral.ai/inference/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "sourceUrl": "https://docs.mistral.ai/inference/pricing",
+      "verifiedAt": null
+    },
+    "version": "mistral-medium-3-5-26-04",
+    "releaseDate": null,
+    "contextTokens": 256000,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "mistral-ai",
+    "unverifiedPricing": {
+      "price": "$1.50 / $7.50",
+      "priceSub": "Ввод / вывод · за 1 млн токенов",
+      "input": 1.5,
+      "output": 7.5,
+      "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+    },
+    "unverifiedRelease": "2026-05",
+    "unverifiedEditorial": {
+      "weak": "При очень сложном reasoning флагман может быть надёжнее; проверьте региональные особенности тарифа.",
+      "use": "Сбалансированный вариант для разработки и рабочих приложений."
+    },
+    "status": "deprecated",
+    "statusNotes": "Поставщик помечает модель как устаревшую с 2026-10-31 и рекомендует Mistral Large 4 для новых интеграций.",
+    "statusSourceUrl": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
+    "statusVerifiedAt": "2026-12-07",
+    "contextNotes": "Поставщик обозначает контекст как 256K. Модель устарела; доступность версии API следует проверить отдельно.",
+    "capabilitiesSourceUrl": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "Mistral Small 4",
+    "vendor": "Mistral AI",
+    "icon": "M",
+    "tone": "rose",
+    "price": "$0.15 / $0.60",
+    "priceSub": "Ввод / вывод · за 1 млн токенов",
+    "cost": 0.15,
+    "skills": [
+      "Низкая цена",
+      "Код",
+      "Рассуждение",
+      "Открытые веса"
+    ],
+    "use": "Экономичная обработка текста и кода с возможностью собственного размещения.",
+    "country": "Франция",
+    "flag": "🇫🇷",
+    "detail": "Гибридная instruct/reasoning MoE-модель с мультимодальным входом. В официальной таблице весов указаны 119 млрд общих и 6.5 млрд активных параметров.",
+    "url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+    "release": null,
+    "weak": "Для собственного запуска нужно учитывать все 119 млрд параметров. Объём активных параметров не отражает размер загружаемых весов.",
+    "pair": "Подходит для частного развёртывания и дешёвого извлечения; связка с reranker и строгой схемой часто полезнее увеличения промпта.",
+    "id": "models-30",
+    "sourceUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 0.15,
+      "output": 0.6,
+      "sourceUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+      "verifiedAt": "2026-12-06"
+    },
+    "version": "mistral-small-2603",
+    "releaseDate": null,
+    "contextTokens": 256000,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "mistral-ai",
+    "capabilitiesSourceUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-03"
+  },
+  {
+    "name": "GLM-5.3",
+    "vendor": "Z.ai (Zhipu AI)",
+    "icon": "智",
+    "tone": "teal",
+    "price": "$1.40 / $4.40",
+    "priceSub": "Вход / выход · USD за 1 млн токенов",
+    "cost": 2,
+    "skills": [
+      "Код",
+      "Рассуждение",
+      "Инструменты",
+      "Агентность"
+    ],
+    "use": "Программирование, рассуждения и текстовые агентные задачи",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Текстовая модель Z.ai для программирования и агентных задач. Рассуждение включено всегда; доступны уровни low, high и max.",
+    "url": "https://docs.z.ai/guides/llm/glm-5.3",
+    "release": null,
+    "weak": "Отключение рассуждений не поддерживается. При миграции параметр thinking.type: disabled приведёт к ошибке; используйте enabled с нужным уровнем reasoning_effort.",
+    "pair": "Для агентного программирования подключайте песочницу, минимальные права и независимый тест-раннер; храните трассу вызовов.",
+    "id": "models-31",
+    "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 1.4,
+      "output": 4.4,
+      "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
+      "verifiedAt": "2026-12-07",
+      "cachedInput": 0.26,
+      "conditions": "USD за миллион токенов. Хранение кэша временно бесплатно; встроенный веб-поиск оплачивается отдельно."
+    },
+    "version": "glm-5.3",
+    "releaseDate": null,
+    "contextTokens": 1000000,
+    "maxOutputTokens": 128000,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "reasoning",
+      "function-calling",
+      "structured-output"
+    ],
+    "useCases": [
+      "code",
+      "reasoning",
+      "text"
+    ],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "z-ai-zhipu-ai",
+    "unverifiedPricing": {
+      "price": "$1.40 / $4.40",
+      "priceSub": "Ввод / вывод · тариф одного из API-провайдеров",
+      "input": 1.4,
+      "output": 4.4,
+      "sourceUrl": "https://docs.mistral.ai/inference/pricing"
+    },
+    "unverifiedRelease": "2026-08",
+    "contextNotes": "Поставщик указывает 1M входного контекста и 128K максимального вывода; значения в каталоге раскрыты как десятичные тысячи и миллионы.",
+    "capabilitiesSourceUrl": "https://docs.z.ai/guides/llm/glm-5.3",
+    "capabilitiesVerifiedAt": "2026-12-07"
+  },
+  {
+    "name": "DeepSeek V4 Pro",
+    "vendor": "DeepSeek",
+    "icon": "◌",
+    "tone": "blue",
+    "price": "$1.32 / $3.96",
+    "priceSub": "Пиковый тариф · ввод / вывод за 1 млн · без кэша",
+    "cost": 1.32,
+    "skills": [
+      "Рассуждение",
+      "Код",
+      "Агентность",
+      "Инструменты"
+    ],
+    "use": "Сложные инженерные задачи и агентная работа с большим контекстом.",
+    "country": "Китай",
+    "flag": "🇨🇳",
+    "detail": "Старшая модель DeepSeek V4 с контекстом до 1 млн токенов. API поддерживает вызов инструментов; цены вне пиковых часов ниже.",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "release": null,
+    "weak": "Пиковая цена меняется по времени; проверьте, что endpoint действительно маршрутизирует на Pro, а не заменённую версию.",
+    "pair": "Используйте для трудных шагов и генерации плана, Flash — для массового исполнения; фиксируйте версию модели в оценочных тестах.",
+    "id": "models-32",
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "verifiedAt": null,
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 1.32,
+      "output": 3.96,
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "verifiedAt": "2026-12-06",
+      "cachedInput": 0.044,
+      "offPeak": {
+        "input": 0.66,
+        "output": 1.98,
+        "cachedInput": 0.022
+      },
+      "conditions": "Базовое сравнение использует пиковый тариф без кэша. Вне пиковых часов действует половина цены. Часы и праздничные исключения указаны в документации."
+    },
+    "version": "DeepSeek-V4-Pro-0813",
+    "releaseDate": null,
+    "contextTokens": 1000000,
+    "maxOutputTokens": 384000,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "providerId": "deepseek",
+    "capabilitiesSourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "capabilitiesVerifiedAt": "2026-12-06",
+    "unverifiedRelease": "2026-08"
+  },
+  {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "vendor": "Google",
+    "providerId": "google",
+    "version": "gemini-4-carbon",
+    "releaseDate": null,
+    "release": null,
+    "description": "Модель Google для сложных рассуждений и программирования.",
+    "detail": "Мультимодальная модель Google для программирования, рассуждений и многошаговых агентов с текстовым выходом. Контекст общий для входа и выхода; расширенная генерация требует режима long decode.",
+    "use": "Программирование и сложные рассуждения",
+    "skills": [
+      "Код",
+      "Рассуждение"
+    ],
+    "country": "США",
+    "flag": "🇺🇸",
+    "icon": "◈",
+    "tone": "blue",
+    "price": "$4 / $20",
+    "priceSub": "Стандартный API · ввод / вывод за 1 млн",
+    "pricing": {
+      "currency": "USD",
+      "unit": "million_tokens",
+      "input": 4,
+      "output": 20,
+      "cachedInput": 0.2,
+      "batch": {
+        "input": 2,
+        "output": 10
+      },
+      "conditions": "Выход включает thinking tokens. Кэширование только неявное. Вызовы поиска оплачиваются отдельно.",
+      "sourceUrl": "https://aistudio.google.com/docs/pricing",
+      "verifiedAt": "2026-12-06"
+    },
+    "contextTokens": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "features": [
+      "function-calling",
+      "structured-output",
+      "reasoning"
+    ],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "sourceUrl": "https://aistudio.google.com/docs/pricing",
+    "verifiedAt": null,
+    "contextNotes": "Единый лимит входа и выхода — 1048576 токенов. Синхронный вывод по умолчанию до 65536; режим long decode допускает до 1048576 в пределах общего окна.",
+    "capabilitiesSourceUrl": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "weak": "Явное кэширование не поддерживается: доступно только неявное. Расширенный вывод требует отдельного режима; бесплатного тарифа модели нет."
+  },
+  {
+    "id": "gigachat-3-ultra",
+    "name": "GigaChat 3 Ultra",
+    "vendor": "Сбер",
+    "providerId": "sber",
+    "version": "GigaChat-3-Ultra",
+    "releaseDate": null,
+    "release": null,
+    "detail": "Модель доступна физическим лицам в freemium-режиме. По официальной карточке, физлица и юрлица на платных тарифах пока не имеют доступа к Ultra.",
+    "description": "По документации Сбера, модель доступна физическим лицам в рамках freemium-режима. Лимиты и коммерческие условия требуют отдельной проверки.",
+    "use": "Генерация текста",
+    "skills": [
+      "Текст"
+    ],
+    "country": "Россия",
+    "flag": "🇷🇺",
+    "icon": "◈",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Есть условно бесплатный режим, лимиты требуют проверки",
+    "pricing": {
+      "currency": null,
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "freeQuota": true,
+      "sourceUrl": null,
+      "verifiedAt": null
+    },
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "sourceUrl": "https://developers.sber.ru/docs/ru/gigachat/models/main",
+    "verifiedAt": null,
+    "descriptionSourceUrl": "https://developers.sber.ru/docs/ru/gigachat/models/main",
+    "descriptionVerifiedAt": "2026-12-06",
+    "unverifiedPricing": {
+      "price": "Тариф требует проверки",
+      "priceSub": "Условно бесплатный режим для физлиц · лимиты уточняются",
+      "input": null,
+      "output": null,
+      "sourceUrl": null
+    },
+    "cost": null,
+    "weak": "Доступ ограничен freemium-режимом физических лиц; наличие платного тарифа не предоставляет доступ к этой модели.",
+    "capabilitiesSourceUrl": "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-3-ultra",
+    "capabilitiesVerifiedAt": "2026-12-07",
+    "url": "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-3-ultra",
+    "freeQuota": true
+  },
+  {
+    "id": "yandexgpt-pro",
+    "name": "YandexGPT Pro",
+    "vendor": "Яндекс",
+    "providerId": "yandex",
+    "version": null,
+    "releaseDate": null,
+    "release": null,
+    "detail": "Базовая модель указана в документации Yandex DataSphere среди доступных foundation models. Версия и тариф API требуют уточнения.",
+    "description": "Базовая модель указана в документации Yandex DataSphere среди доступных foundation models. Версия и тариф API требуют уточнения.",
+    "use": "Генерация текста",
+    "skills": [
+      "Текст"
+    ],
+    "country": "Россия",
+    "flag": "🇷🇺",
+    "icon": "◈",
+    "tone": "blue",
+    "price": "Тариф требует проверки",
+    "priceSub": "Подтверждённая цена за миллион токенов неизвестна",
+    "pricing": {
+      "currency": null,
+      "unit": "million_tokens",
+      "input": null,
+      "output": null,
+      "freeQuota": null,
+      "sourceUrl": null,
+      "verifiedAt": null
+    },
+    "contextTokens": null,
+    "maxOutputTokens": null,
+    "modalities": {
+      "input": [],
+      "output": []
+    },
+    "features": [],
+    "useCases": [],
+    "pros": [],
+    "cons": [],
+    "benchmarkIds": [],
+    "sourceUrl": "https://yandex.cloud/en/docs/datasphere/concepts/models/foundation-models",
+    "verifiedAt": null,
+    "descriptionSourceUrl": "https://yandex.cloud/en/docs/datasphere/concepts/models/foundation-models",
+    "descriptionVerifiedAt": "2026-12-06",
+    "unverifiedPricing": {
+      "price": "Тариф требует проверки",
+      "priceSub": "Валюта и единицы тарифа требуют проверки",
+      "input": null,
+      "output": null,
+      "sourceUrl": null
+    },
+    "cost": null
+  }
+]

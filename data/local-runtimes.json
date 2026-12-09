@@ -1,0 +1,88 @@
+[
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "description": "Приложение и локальная среда запуска. Выберите локальную модель в интерфейсе или терминале.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "formats": [],
+    "installation": "Установите приложение с официального сайта.",
+    "commands": [
+      "ollama",
+      "ollama run hf.co/Qwen/Qwen3-8B-GGUF:Q4_K_M"
+    ],
+    "sourceUrl": "https://docs.ollama.com/quickstart",
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "lm-studio",
+    "name": "LM Studio",
+    "description": "Приложение с CLI для загрузки моделей, чата и локального API.",
+    "platforms": [],
+    "formats": [],
+    "installation": "CLI lms входит в установленное приложение LM Studio.",
+    "commands": [
+      "lms --help",
+      "lms get",
+      "lms chat",
+      "lms server start"
+    ],
+    "sourceUrl": "https://lmstudio.ai/docs/cli",
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "llama-cpp",
+    "name": "llama.cpp",
+    "description": "Среда инференса C/C++ с терминальным чатом и API-сервером.",
+    "platforms": [],
+    "formats": [
+      "GGUF"
+    ],
+    "installation": "Выберите сборку для своего устройства в официальном репозитории.",
+    "commands": [
+      "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF",
+      "llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF",
+      "llama cli -hf Qwen/Qwen3-8B-GGUF:Q4_K_M"
+    ],
+    "sourceUrl": "https://github.com/ggml-org/llama.cpp",
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "open-webui",
+    "name": "Open WebUI",
+    "description": "Веб-интерфейс к подключённому движку или API. Для инференса требуется отдельный поставщик.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "formats": [],
+    "installation": "В активированном окружении Python 3.12. Для production документация рекомендует Linux.",
+    "commands": [
+      "python -m pip install open-webui",
+      "open-webui serve"
+    ],
+    "sourceUrl": "https://docs.openwebui.com/getting-started/quick-start/",
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "vllm",
+    "name": "vLLM",
+    "description": "Сервер инференса и пакетная обработка. Выберите установку по GPU и драйверу.",
+    "platforms": [],
+    "formats": [],
+    "installation": "Пример для Linux с uv и совместимым GPU. Проверьте требования драйвера в документации.",
+    "commands": [
+      "uv venv --python 3.14 --seed",
+      "source .venv/bin/activate",
+      "uv pip install vllm --torch-backend=auto",
+      "vllm download-kernels",
+      "vllm serve Qwen/Qwen2.5-1.5B-Instruct"
+    ],
+    "sourceUrl": "https://docs.vllm.ai/en/latest/getting_started/quickstart/",
+    "verifiedAt": "2026-12-06"
+  }
+]

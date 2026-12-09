@@ -1,0 +1,18 @@
+[
+  {
+    "id": "claude-sonnet-4-5-launch",
+    "title": "Anthropic выпустила Claude Sonnet 4.5 и Claude Agent SDK",
+    "summary": "Публикация о запуске модели, обновлениях Claude Code и выпуске SDK для агентных приложений. Сведения отражают состояние продуктов на дату анонса.",
+    "publishedAt": "2025-09-29",
+    "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-4-5",
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "gpt-5-api-launch",
+    "title": "GPT-5, mini и nano появились в API OpenAI",
+    "summary": "OpenAI представила три размера моделей GPT-5 для API и настройки управления рассуждением и подробностью ответа. Это исторический анонс, актуальные тарифы проверяются отдельно в каталоге.",
+    "publishedAt": "2025-08-07",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-5-for-developers/",
+    "verifiedAt": "2026-12-06"
+  }
+]

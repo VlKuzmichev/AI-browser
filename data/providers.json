@@ -1,0 +1,164 @@
+[
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "google-deepmind",
+    "name": "Google DeepMind",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "alibaba-cloud",
+    "name": "Alibaba Cloud",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "moonshot-ai",
+    "name": "Moonshot AI",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "z-ai-zhipu-ai",
+    "name": "Z.ai (Zhipu AI)",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "mistral-ai",
+    "name": "Mistral AI",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "anysphere",
+    "name": "Anysphere",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "github-microsoft",
+    "name": "GitHub / Microsoft",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "cognition",
+    "name": "Cognition",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "windsurf",
+    "name": "Windsurf",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "all-hands-ai",
+    "name": "All Hands AI",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "n8n-gmbh",
+    "name": "n8n GmbH",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "langgenius",
+    "name": "LangGenius",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "open-source",
+    "name": "Open source",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "qwen",
+    "name": "qwen",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "microsoft",
+    "name": "microsoft",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "manus-ai",
+    "name": "Manus AI",
+    "sourceUrl": "https://manus.im/",
+    "verifiedAt": "2026-12-06"
+  },
+  {
+    "id": "sber",
+    "name": "Сбер",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "yandex",
+    "name": "Яндекс",
+    "sourceUrl": null,
+    "verifiedAt": null
+  },
+  {
+    "id": "openclaw-foundation",
+    "name": "OpenClaw Foundation",
+    "sourceUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md",
+    "verifiedAt": "2026-12-07"
+  }
+]
